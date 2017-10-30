@@ -1,9 +1,9 @@
 # December to February
 
-Développer un projet de jeu vidéo, en équipe, sur le moteur Unity 3D
-Apprendre à travailler en équipe
-Savoir répondre aux exigences d’un client, d’un public cible ou des standards qualitatifs du marché
-Apprendre à communiquer autour de son projet, maîtriser avec le jargon propre au métier
+1. Développer un projet de jeu vidéo, en équipe, sur le moteur Unity 3D
+2. Apprendre à travailler en équipe
+3. Savoir répondre aux exigences d’un client, d’un public cible ou des standards qualitatifs du marché
+4. Apprendre à communiquer autour de son projet, maîtriser avec le jargon propre au métier
 
 - L’industrie du jeu vidéo : Son histoire, ses métiers, son évolution
 - Le game design : Comment conceptualiser son jeu, le structurer, et le présenter à une équipe ou un publisher
