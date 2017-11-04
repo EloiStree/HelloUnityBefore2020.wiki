@@ -26,3 +26,7 @@
 '
 # Inspector Editor
 ''
+
+# Cool to know
+['Editor editor = Editor.CreateEditor(_course);
+        editor.DrawDefaultInspector();'](https://answers.unity.com/questions/427638/call-inspector-on-custom-window-editor.html)
