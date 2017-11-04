@@ -1,14 +1,13 @@
 
 # Window Editor
-'
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEditor;
-using System;
-
-public class CourseByManualWindowEditor : EditorWindow
-{
+' using System.Collections;
+ using System.Collections.Generic;
+ using UnityEngine;
+ using UnityEditor;
+ using System;
+ 
+ public class CourseByManualWindowEditor : EditorWindow
+ {
     public static string _text;
 
     static void CreateNewWindow(CourseByManual course)
@@ -23,7 +22,7 @@ public class CourseByManualWindowEditor : EditorWindow
     {
         GUILayout.Label("Hey mon ami !", EditorStyles.boldLabel, GUILayout.Width(300));
     }
-}
+ }
 '
 # Inspector Editor
 ''
