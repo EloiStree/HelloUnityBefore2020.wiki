@@ -8,7 +8,7 @@ Voici les blocs principaux qui devront être abordés au fil des semaines.
 -	[L’exploitation d’Unity3D (découverte, approfondissement et spécificités du moteur Unity 3D)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23006)		
 -	[L’écriture de scripts C#, dont des scripts complexes](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23007)		
 -	[Les bonnes pratiques pour rendre ses scripts lisibles & réutilisables par tous](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008)		
--	[Les design patterns](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23001)		
+-	[Les design patterns](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23019)		
 -	[L’intégration des assets de l’équipe artistique](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23009)		
 -	[La création d’un personnage, de ses animations à son intelligence artificielle, ainsi que sa “state machine”](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23010)		
 -	[Les shaders](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23011)		
