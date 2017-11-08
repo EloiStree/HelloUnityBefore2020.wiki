@@ -9,5 +9,6 @@ http://jams.center/ - jams.center@gmail.com
 
 Si vous avez des propositions ou complaint:
 [C'est part ici](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/issues)      
+Si vous avez un blague sur le cours à partager: Partager là ici :)
 Si vous désirez savoir mon âge ?
 [C'est par là](https://youtu.be/dQw4w9WgXcQ)
