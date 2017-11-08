@@ -8,7 +8,8 @@ Voici les blocs principaux qui devront être abordés:
 -	[La création d’un jeu de société : Application de la théorie sur le game design au sein d’un atelier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23003)		
 -	[Le versioning à travers l’utilisation de Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)		
 -	[Le langage C#, l’utilisation des concepts de l'orienté objet](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23005)
-![](https://programmingpalace.files.wordpress.com/2012/06/i_will_not_do_it_again.jpg)       		
+![](https://programmingpalace.files.wordpress.com/2012/06/i_will_not_do_it_again.jpg)        
+       		
 -	[L’exploitation d’Unity3D (découverte, approfondissement et spécificités du moteur Unity 3D)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23006)		
 -	[L’écriture de scripts C#, dont des scripts complexes](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23007)		
 -	[Les bonnes pratiques pour rendre ses scripts lisibles & réutilisables par tous](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008)		
