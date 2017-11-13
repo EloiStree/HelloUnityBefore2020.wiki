@@ -25,3 +25,7 @@ Voici les blocs principaux qui devront être abordés:
 -	[Les techniques d’optimisation](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23017)		
 -	[La création d’un prototype de jeu plus avancé, en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)		
 
+
+-----------------------
+## Matière intéressante à ajouter plus tard
+- [Visual Studio Truc & Astuce](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23020)	
