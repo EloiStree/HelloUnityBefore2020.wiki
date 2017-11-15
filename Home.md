@@ -27,5 +27,5 @@ Voici les blocs principaux qui devront être abordés:
 
 
 -----------------------
-## Matières intéressantes à ajouter plus tard
+## Autre matières intéressantes
 - [Visual Studio: Truc & Astuce](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021)	
