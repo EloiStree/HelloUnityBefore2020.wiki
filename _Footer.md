@@ -6,7 +6,7 @@ Dirigé par des ateliers, des exercices et des challenges en cours.
 > `[V€] (...) "€" Mean that the access to the information is no free` 
 
 Si vous avez des questions, je vous invite à me contacter:      
-eloi@jams.center
+eloi@jams.center - https://www.facebook.com/streeeloi
 
 Si vous avez des propositions ou complaint:
 [C'est part ici](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/issues)      
