@@ -17,6 +17,10 @@
 - [Le débuggage](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23016)
 - [Les techniques d'optimisations](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23017)
 - [Création en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)
+## Autres Matières
+- [Visual Studio: Tips & Tricks](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021) 
+- [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
+
 
 # Référence
 - [Unity Tutorials](https://unity3d.com/fr/learn/tutorials)
