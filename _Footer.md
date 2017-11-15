@@ -8,7 +8,7 @@ Dirigé par des ateliers, des exercices et des challenges en cours.
 Si vous avez des questions, je vous invite à me contacter:      
 eloi@jams.center - https://www.facebook.com/streeeloi
 
-Si vous avez des propositions ou complaint:
+Si vous avez des propositions ou complaintes:
 [C'est part ici](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/issues)      
 Si vous avez un blague en image sur le cours à partager: [Partagez là ici](https://goo.gl/forms/pk0GokGLps7SM4eC2) :)       
 Si vous voulez ajouter des questions au cours: [Écrivez là ici](https://goo.gl/forms/3oDXbP3MM4pjPsmJ2)        
