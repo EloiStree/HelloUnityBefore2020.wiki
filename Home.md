@@ -3,11 +3,11 @@
 
 # Devenir un développeur Unity en 70 jours
 Voici les blocs principaux qui devront être abordés:			
--[L’industrie du jeu vidéo : Son histoire, ses métiers, son évolution](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23001)
--[Le game design : Comment conceptualiser son jeu, le structurer, et le présenter à une équipe ou un publisher](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23002)
--[La création d’un jeu de société : Application de la théorie sur le game design au sein d’un atelier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23003)
--[Le versioning à travers l’utilisation de Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)
--[Le langage C#, l’utilisation des concepts de l'orienté objet](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23005)
+- [L’industrie du jeu vidéo : Son histoire, ses métiers, son évolution](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23001)
+- [Le game design : Comment conceptualiser son jeu, le structurer, et le présenter à une équipe ou un publisher](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23002)
+- [La création d’un jeu de société : Application de la théorie sur le game design au sein d’un atelier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23003)
+- [Le versioning à travers l’utilisation de Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)
+- [Le langage C#, l’utilisation des concepts de l'orienté objet](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23005)
        		
 -[L’exploitation d’Unity3D (découverte, approfondissement et spécificités du moteur Unity 3D)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23006)
 -[L’écriture de scripts C#, dont des scripts complexes](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23007)
