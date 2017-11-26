@@ -22,6 +22,12 @@
 - [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
 
 
+## Challenges
+- [Katamari](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237007)
+- [Visual TDD](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237008) 
+- [Crappy Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237009)
+- [Twitch Play](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237010)
+
 # Référence
 - [Unity Tutorials](https://unity3d.com/fr/learn/tutorials)
 - [Open Class Room](https://openclassrooms.com/courses/realisez-votre-premier-jeu-video-avec-unity)
