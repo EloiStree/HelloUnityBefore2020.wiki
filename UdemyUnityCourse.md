@@ -46,7 +46,7 @@
 - Connaissez-vous Mantis ?
 - Savez-vous écrire un bug report ?
 - Savez-vous ce que veux dire "Step by Step" ?
-- Savez-vous la différence entre un bug bloquant ?
+- Savez-vous la différence entre un bug bloquant et mineur ?
 - Connaissez-vous Unity Answer ?
 
 - Savez-vous ce que veut dire "Eat the Frog" ^^ ?
