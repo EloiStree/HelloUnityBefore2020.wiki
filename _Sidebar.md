@@ -46,5 +46,6 @@
 - [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 # Certifications
-- Udemy: Unity Course ?
-- Udemy: Ultimate Guide ?
+### Udemy
+- [Unity Course](UdemyUnityCourse)
+- [Ultimate Guide](UdemyUltimateGuide)
