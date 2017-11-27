@@ -17,17 +17,19 @@ Voici les blocs principaux qui devront être abordés:
 - [Les bonnes pratiques pour rendre ses scripts lisibles & réutilisables par tous](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008)
 - [L’intégration des assets de l’équipe artistique](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23009)
 - [La création d’un personnage, de ses animations à son intelligence artificielle, ainsi que sa “state machine”](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23010)
-- [Les shaders](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23011)
 - [L’intégration d’un environnement sonore](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23012)
 - [La création de mini-jeux 2D et 3D](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23013)
+- [Les shaders](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23011)
+
 ### Medior
 - [Le développement d’outils visuels pour faciliter le travail des artistes et designers](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014)
-- [L’AR (réalité augmentée), de la VR (réalité virtuelle) et de la vidéo 360°](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23015)
-### Senior
+- [Les design patterns](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23019)
+- [La création d’un prototype de jeu plus avancé, en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)
 - [Le debugging](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23016)
 - [Les techniques d’optimisation](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23017)
-- [La création d’un prototype de jeu plus avancé, en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)
-- [Les design patterns](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23019)
+
+### Divers
+- [L’AR (réalité augmentée), de la VR (réalité virtuelle) et de la vidéo 360°](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23015)
 
 
 -----------------------
