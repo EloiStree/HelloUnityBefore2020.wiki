@@ -3,25 +3,31 @@
 
 # Devenir un développeur Unity en 70 jours
 Voici les blocs principaux qui devront être abordés:			
+## Design
 - [L’industrie du jeu vidéo : Son histoire, ses métiers, son évolution](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23001)
 - [Le game design : Comment conceptualiser son jeu, le structurer, et le présenter à une équipe ou un publisher](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23002)
 - [La création d’un jeu de société : Application de la théorie sur le game design au sein d’un atelier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23003)
+## Programmation
 - [Le versioning à travers l’utilisation de Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)
-- [Le langage C#, l’utilisation des concepts de l'orienté objet](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23005)      		
+- [Le langage C#, l’utilisation des concepts de l'orienté objet](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23005) 
+## Unity     		
 - [L’exploitation d’Unity3D (découverte, approfondissement et spécificités du moteur Unity 3D)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23006)
 - [L’écriture de scripts C#, dont des scripts complexes](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23007)
+## Junior
 - [Les bonnes pratiques pour rendre ses scripts lisibles & réutilisables par tous](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008)
-- [Les design patterns](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23019)
 - [L’intégration des assets de l’équipe artistique](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23009)
 - [La création d’un personnage, de ses animations à son intelligence artificielle, ainsi que sa “state machine”](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23010)
 - [Les shaders](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23011)
 - [L’intégration d’un environnement sonore](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23012)
 - [La création de mini-jeux 2D et 3D](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23013)
+## Medior
 - [Le développement d’outils visuels pour faciliter le travail des artistes et designers](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014)
 - [L’AR (réalité augmentée), de la VR (réalité virtuelle) et de la vidéo 360°](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23015)
+## Senior
 - [Le debugging](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23016)
 - [Les techniques d’optimisation](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23017)
 - [La création d’un prototype de jeu plus avancé, en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)
+- [Les design patterns](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23019)
 
 
 -----------------------
