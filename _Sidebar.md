@@ -39,7 +39,7 @@
 # Un peu de fun ?
 - [Commit Stip](http://www.commitstrip.com/en/?)
 - [Les joies du code](http://lesjoiesducode.fr/)
-- [CodinGame](https://www.codingame.com/leaderboards/challenge/platinum-rift-2/country/be)
+- [CodinGame](https://www.codingame.com/ide/puzzle/platinum-rift-episode-2)
 
 # Envie d'interagir ?
 - [Question](https://goo.gl/forms/3oDXbP3MM4pjPsmJ2)
