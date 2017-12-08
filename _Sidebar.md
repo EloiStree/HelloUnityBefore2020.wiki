@@ -17,6 +17,7 @@
   N. [Le débuggage](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23016)       
   O. [Les techniques d'optimisations](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23017)       
   P. [Création en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)       
+  Z. [Certification](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)   
 ### Autres Matières
 - [Visual Studio: Tips & Tricks](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021) 
 - [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
