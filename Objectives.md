@@ -3,6 +3,7 @@ Du 30/10/2017 au 27/04/2018
 ## Description
 "Au terme de la formation, chaque apprenant aura la capacité de maîtriser un moteur de jeux vidéo pour créer son propre jeu ou de rejoindre une équipe de développement de jeux."        
 Source: [Website](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer)       
+       
 **Requis:**       
 - très bonnes connaissances en C #
 - autodidacte, motivé, proactif, curieux
