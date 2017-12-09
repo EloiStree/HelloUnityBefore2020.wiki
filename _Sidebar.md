@@ -3,11 +3,13 @@ _Liens temporaires au workshop actuelle_
 - [Objectives](Objectives)     
 => [**To Do Today**](ToDoToday) <=
 - [Certification](Certification)
-- [Shared Code](https://codeshare.io/HelloUnity)
-- [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
 
+ 
+- [Shared Code](https://codeshare.io/HelloUnity)  
+- [Discord](https://discord.gg/U4PpdEj)
+- [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)  
 
-
+---------------------
 # Cours
 - [Table des matières](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/home)       
   A. [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)       
