@@ -1,5 +1,5 @@
-/!\ This page index what the topics in the course [Udemy: Unity Certification](https://www.udemy.com/unitycert/learn/v4/overview) 
-Please support the official release. /!\
+/!\ This page is based on the course [Udemy: Unity Certification](https://www.udemy.com/unitycert/learn/v4/overview).
+The goal is to invites students of learn by themself or to find some help by supporting the official release. /!\
 
 # Introduction 
 
