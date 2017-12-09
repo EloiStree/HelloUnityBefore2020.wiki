@@ -11,7 +11,7 @@ Source: [Website](http://www.technifutur.be/formations-informatique-formations-p
 - vif intérêt pour le développement du jeu vidéo
 
 ## Objectifs principaux de la formation 
-- Développer un projet de jeu vidéo, en équipe, sur le moteur Unity 3D
+-  Savoir développer un projet de jeu vidéo, en équipe, sur le moteur Unity 3D
 - Apprendre à travailler en équipe
 - Savoir répondre aux exigences d’un client, d’un public cible ou des standards qualitatifs du marché
 - Apprendre à communiquer autour de son projet, maîtriser avec le jargon propre au métier
