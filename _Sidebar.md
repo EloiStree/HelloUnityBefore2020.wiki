@@ -59,6 +59,6 @@ _Liens temporaires au workshop actuelle_
 - [Blague](https://goo.gl/forms/pk0GokGLps7SM4eC2)
 - [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-# Index
-Online: [Unity Course](UdemyUnityCourse),[Ultimate Guide](UdemyUltimateGuide),[Unity Tutorial](UnityTutorials)     
-Previous: [Anthony Kozak](AnthonyKozak)     
+# Source de ce cours
+[Unity Manual](https://docs.unity3d.com/Manual/index.html), [Google](https://www.google.be/), [My researches](http://www.jams.center/projectsandresearches/) & [Experiences](https://www.linkedin.com/in/jamscenter/), [Unity Course](UdemyUnityCourse),[Ultimate Guide](UdemyUltimateGuide),[Unity Tutorial](UnityTutorials), [Anthony Kozak](AnthonyKozak)     
+Previous:      
