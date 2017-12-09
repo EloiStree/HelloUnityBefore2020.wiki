@@ -1,6 +1,6 @@
 /!\ This page is based on the course [Udemy: Unity Certification](https://www.udemy.com/unitycert/learn/v4/overview).
 The goal is to invites students of learn by themself or to find some help by supporting the official release. /!\
-__Course Owner: [GameDev.tv](https://www.udemy.com/user/gamedevtv/) - [Ben Tristem](https://www.udemy.com/user/bentristem/) - [Sam Pattuzzi](https://www.udemy.com/user/samuel-pattuzzi/)__
+__Course Owners: [GameDev.tv](https://www.udemy.com/user/gamedevtv/) - [Ben Tristem](https://www.udemy.com/user/bentristem/) - [Sam Pattuzzi](https://www.udemy.com/user/samuel-pattuzzi/)__
 
 
 # Introduction 
