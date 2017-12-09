@@ -28,7 +28,9 @@ _Liens temporaires au workshop actuelle_
   N. [Le débuggage](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23016)       
   O. [Les techniques d'optimisations](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23017)       
   P. [Création en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)       
-  Z. [Certification](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)   
+  Z. [Certification](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)  
+
+  0. [Logiciels](Logiciels) 
 ### Autres Matières
 - [Visual Studio: Tips & Tricks](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021) 
 - [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
@@ -65,3 +67,4 @@ _Liens temporaires au workshop actuelle_
 
 # Source de ce cours
 [Unity Manual](https://docs.unity3d.com/Manual/index.html), [Google](https://www.google.be/), [My researches](http://www.jams.center/projectsandresearches/) & [Experiences](https://www.linkedin.com/in/jamscenter/), [Unity Course](UdemyUnityCourse), [Ultimate Guide](UdemyUltimateGuide), [Unity Tutorial](UnityTutorials), [Anthony Kozak](AnthonyKozak), [Pierre Guerand](PierreGuerand)    
+
