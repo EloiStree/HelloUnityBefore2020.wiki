@@ -1,7 +1,7 @@
 # Installation & Setup
-- Unity 2017.1
-- Visual Studio 2017 (en anglais) 
-- Git / SourceTree
+- [Unity 2017.1](https://unity3d.com/fr/get-unity/download) ([5.6](https://unity3d.com/fr/get-unity/download/archive))
+- [Visual Studio 2017](https://www.visualstudio.com/) ([2015](https://msdn.microsoft.com/fr-fr/library/mt613162.aspx)) 
+- [Git](https://git-scm.com/) / [SourceTree](https://www.sourcetreeapp.com/)
 
 
 ## Android tools
