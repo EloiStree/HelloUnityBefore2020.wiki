@@ -1,5 +1,5 @@
 /!\ This page is based on the course [Udemy: Unity Certification](https://www.udemy.com/unitycert/learn/v4/overview).
-The goal is to invite students to learn by them-self or to received help by supporting [the official release](https://www.udemy.com/unitycert/learn/v4/overview). /!\
+The goal is to invite students to learn by them-self or to received help by supporting [the official release](https://www.udemy.com/unitycert/learn/v4/overview). /!\      
 __Course Owners: [GameDev.tv](https://www.udemy.com/user/gamedevtv/) - [Ben Tristem](https://www.udemy.com/user/bentristem/) - [Sam Pattuzzi](https://www.udemy.com/user/samuel-pattuzzi/)__
 
 
