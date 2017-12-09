@@ -11,6 +11,9 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités;  
 - bonnes connaissances en anglais
 - vif intérêt pour le développement du jeu vidéo
 
+
+---------------------------------------------
+
 ## Objectifs principaux de la formation 
 - Savoir développer un projet de jeu vidéo, en équipe, sur le moteur Unity 3D
 - Apprendre à travailler en équipe
