@@ -12,6 +12,8 @@ _Liens temporaires au workshop actuelle_
 ---------------------
 # Cours
 - [Table des matières](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/home)       
+
+  0. [Setup / Install](Setup) 
   A. [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)       
   B. [C# / POO](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23005)       
   C. [Unity3D](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23006)       
@@ -30,7 +32,6 @@ _Liens temporaires au workshop actuelle_
   P. [Création en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)       
   Z. [Certification](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)  
 
-  0. [Logiciels](Logiciels) 
 ### Autres Matières
 - [Visual Studio: Tips & Tricks](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021) 
 - [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
