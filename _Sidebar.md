@@ -59,11 +59,6 @@ _Liens temporaires au workshop actuelle_
 - [Blague](https://goo.gl/forms/pk0GokGLps7SM4eC2)
 - [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-# Certifications
-### Udemy
-- [Unity Course](UdemyUnityCourse)
-- [Ultimate Guide](UdemyUltimateGuide)
-### Unity
-- [Unity Tutorial](UnityTutorials)
-### Previous
-- [Anthony Kozak](AnthonyKozak)
+# Index
+Online: [Unity Course](UdemyUnityCourse),[Ultimate Guide](UdemyUltimateGuide),[Unity Tutorial](UnityTutorials)     
+Previous: [Anthony Kozak](AnthonyKozak)     
