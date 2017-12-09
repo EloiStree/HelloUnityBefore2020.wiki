@@ -37,12 +37,14 @@ Source: [Website](http://www.technifutur.be/formations-informatique-formations-p
 - La création d’un prototype de jeu plus avancé, en équipe
 
 
-## Formateurs[![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
-- [Alexandre Wyns](https://www.linkedin.com/in/wynsalexandre/)
-[![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
-- [Chérif Younis](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/) 
+## Formateurs
+Alexandre Wyns | Chérif Younis | Strée Eloi | Ludovic Mahieu
+--- |--- |--- |--- 
+[![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/wynsalexandre/)
+[Alexandre Wyns](https://www.linkedin.com/in/wynsalexandre/) |
+[![](https://media.licdn.com/media/p/2/005/073/277/1dac060.jpg)](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)
+[Chérif Younis](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/) |
 [![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/1935820_10208588672383949_6877108617975088630_n.jpg?oh=6f968795c2ff102d09a03eb5c1b25cc0&oe=5ABEFFD2)](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
-- [Strée Eloi](https://www.linkedin.com/in/jamscenter/)
-[![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
-- [Ludovic Mahieu](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
+[Strée Eloi](https://www.linkedin.com/in/jamscenter/) |
+[![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/ludovic-mahieu-03631173/) [Ludovic Mahieu](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
  
