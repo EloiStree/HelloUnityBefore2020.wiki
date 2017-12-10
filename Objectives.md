@@ -24,6 +24,44 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 ### Objectif Secondaire
 - [Unity Certified Developer](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
 
+### Planning
+#### Initation, 31 Oct
+- Histoire du jeux vieux (A)
+- Découvert de Unity (L)
+- Les bases de C# et du scripting (C)
+- Les découverts de Unity 3D (C)
+- Mini-jeux 2D / 3D / AI (C)
+- Interface Graphique (E)
+- Rotation, Physics & Mesh (E)
+- Création de scripts d'édition (E)
+- Gestion de production (E)
+- TDD et test unitaire (E)
+#### Noël, 21 Dec
+- Publictation d'un application Android (E)
+- Mise à niveau sur les sujets non abordés (E)
+- Connexion aux API & à REST (E)
+- Méthodes de stockage (E)
+- Pratique à l'aide de Twitch Play (E)
+- AR/VR, Code Refactoring, Game Jam (E)
+#### Global Game Jam, 26 Jan
+- Unity Analytics, Ads (L)
+- Unity Remote, Cloud (L)
+#### Artiste Week, 12 Fév
+- Découvert de Unity pour les artistes (E)
+- Self-study pour les programmeurs (E)
+#### Atelier en commun, 18 Fév
+- Game Design (A)
+- Atelier de Game Design (A)
+- Kick off des projets (A)
+- Support Art/Prog (E,M)
+- Self-Study (None,A)
+- Support Art/Prog (E,M)
+- Self-Study (None,A)
+- Game Design Coaching (A)
+- Business  (Fishing)
+- Présentation des projets
+
+
 ## Contenu de la formation :
 - L’industrie du jeu vidéo : Son histoire, ses métiers, son évolution
 - Le game design : Comment conceptualiser son jeu, le structurer, et le présenter à une équipe ou un publisher
