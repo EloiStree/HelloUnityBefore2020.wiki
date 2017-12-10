@@ -48,7 +48,8 @@ Alexandre Wyns | Chérif Younis | Strée Eloi | Ludovic Mahieu
 [![](https://media.licdn.com/media/p/4/000/17a/06e/1da913a.jpg)](https://www.linkedin.com/in/wynsalexandre/)[Alexandre Wyns](https://www.linkedin.com/in/wynsalexandre/) | [![](https://pbs.twimg.com/profile_images/929542711178383360/jpy4qvsI.jpg)](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)[Chérif Younis](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/) | [![](https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/3/000/2a6/1fe/03b2651.jpg)](https://www.linkedin.com/in/jamscenter/)[Strée Eloi](https://www.linkedin.com/in/jamscenter/) | [![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/ludovic-mahieu-03631173/)[Ludovic Mahieu](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
 
 ## Student
-
+4 | 8 | 12 
+--- | --- | ---
 [BARUDY	Diego](https://www.linkedin.com/in/diego-barudy-65b4a6aa/) | [JARDON	Tristan](https://www.linkedin.com/in/tristan-jardon/) | [GENGLER	Corentin](https://www.linkedin.com/in/corentin-gengler/)    
 [MALET 	François](https://www.linkedin.com/in/maletfrancois/) | [STAES 	Cédric](https://www.linkedin.com/in/staescedric/) | [VALENTE	François](https://www.linkedin.com/in/valentefrancois/)     
 [BADOU 	Shaun](https://www.linkedin.com/in/shaun-badou/) | [HUTTMACHER	Olivier](https://www.linkedin.com/in/olivier-huttmacher-6259b2a8/) | [JANSSENS	François](https://www.linkedin.com/in/fran%C3%A7ois-janssens/)     
