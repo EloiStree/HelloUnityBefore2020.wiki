@@ -25,10 +25,6 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 - [Unity Certified Developer](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
 
 ### Planning
-([A](https://www.linkedin.com/in/wynsalexandre/)) = Alexandre, 
-([C](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)) = Chérif, 
-([E](https://www.linkedin.com/in/jamscenter/)) = Eloi, 
-([L](https://www.linkedin.com/in/ludovic-mahieu-03631173/)) = Ludovic 
 #### Initation, 31 Oct
 - Histoire du jeux vieux ([A](https://www.linkedin.com/in/wynsalexandre/))
 - Découvert de Unity ([L](https://www.linkedin.com/in/ludovic-mahieu-03631173/))
@@ -63,7 +59,12 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 - Self-Study (None,[A](https://www.linkedin.com/in/wynsalexandre/))
 - Game Design Coaching ([A](https://www.linkedin.com/in/wynsalexandre/))
 - Business  ([Fishing](http://www.fishingcactus.com/))
-- Présentation des projets , 27 Avril
+- Présentation des projets , 27 Avril       
+
+([A](https://www.linkedin.com/in/wynsalexandre/)) = Alexandre, 
+([C](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)) = Chérif, 
+([E](https://www.linkedin.com/in/jamscenter/)) = Eloi, 
+([L](https://www.linkedin.com/in/ludovic-mahieu-03631173/)) = Ludovic 
 
 ----------------------------------------------
 ## Contenu de la formation :
