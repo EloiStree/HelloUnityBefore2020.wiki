@@ -2,7 +2,9 @@
 Du 30/10/2017 au 27/04/2018 
 ## Description
 "Au terme de la formation, chaque apprenant aura la capacité de maîtriser un moteur de jeux vidéo pour créer son propre jeu ou de rejoindre une équipe de développement de jeux."        
-Source: [Website](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer)       
+Source: [Website](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer)          
+    
+  
 _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -  Version Control - Git  - C#  -     Développement d'un jeu vidéo sous Unity 3D  -      Game Design  -      Atelier Game Design  -     Support/Programmation  -      Support/Art  -   Coaching/Game Design  -    Kick off (préparation et lancement des projets)  -   Business  -    Communication et accompagnement à la recherche d’emploi_
        
 **Requis:**       
