@@ -62,8 +62,8 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 - Support Art/Prog ([E](https://www.linkedin.com/in/jamscenter/),M)
 - Self-Study (None,[A](https://www.linkedin.com/in/wynsalexandre/))
 - Game Design Coaching ([A](https://www.linkedin.com/in/wynsalexandre/))
-- Business  (Fishing)
-- Présentation des projets
+- Business  ([Fishing](http://www.fishingcactus.com/))
+- Présentation des projets , 27 Avril
 
 ----------------------------------------------
 ## Contenu de la formation :
