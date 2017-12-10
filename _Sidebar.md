@@ -67,5 +67,5 @@ _Liens temporaires au workshop actuelle_
 - [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 # Source de ce cours
-[Unity Manual](https://docs.unity3d.com/Manual/index.html), [Google](https://www.google.be/), [My researches](http://www.jams.center/projectsandresearches/) & [Experiences](https://www.linkedin.com/in/jamscenter/), [Unity Course](UdemyUnityCourse), [Ultimate Guide](UdemyUltimateGuide), [Unity Tutorial](UnityTutorials), [Anthony Kozak](AnthonyKozak), [Pierre Guerand](PierreGuerand)    
+[Unity Manual](https://docs.unity3d.com/Manual/index.html), [Google](https://www.google.be/), [My researches](http://www.jams.center/projectsandresearches/) & [Experiences](https://www.linkedin.com/in/jamscenter/), [Unity Course](UdemyUnityCourse), [Ultimate Guide](UdemyUltimateGuide), [Unity Tutorial](UnityTutorials), [Unity Certified Dev](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/UdemyUnityCertificationCourse), [Anthony Kozak](AnthonyKozak), [Pierre Guerand](PierreGuerand)    
 
