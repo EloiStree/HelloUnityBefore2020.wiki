@@ -60,4 +60,4 @@ Alexandre Wyns | Chérif Younis | Strée Eloi | Ludovic Mahieu
 ## Organisateurs
 Technifutur | Fishing Cactus
 --- | ---
-[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/) | [![](http://www.fishingcactus.com/img/fishingcactus_small_normal.svg)](http://www.fishingcactus.com/)
+[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/) | [![](http://www.fishingcactus.com/img/hero-logo.svg)](http://www.fishingcactus.com/)
