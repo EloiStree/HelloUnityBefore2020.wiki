@@ -14,5 +14,7 @@
   - [UI.RawImage](https://docs.unity3d.com/ScriptReference/UI.RawImage.html)
 
 
-- [Delegate](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) / [System.Action](https://forum.unity.com/threads/how-to-use-an-action.339952/) / [UnityEvent](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html)
+- [ ] [Delegate](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) / [System.Action](https://forum.unity.com/threads/how-to-use-an-action.339952/) / [UnityEvent](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html)
 
+# Why
+The idea is to help
