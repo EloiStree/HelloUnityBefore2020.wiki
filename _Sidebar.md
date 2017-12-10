@@ -47,7 +47,7 @@ _Liens temporaires au workshop actuelle_
 ### After work
 - [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
 
-# Learn Unity
+# Formations Unity
 
 - [Unity Tutorials](https://unity3d.com/fr/learn/tutorials)
 - [Open Class Room](https://openclassrooms.com/courses/realisez-votre-premier-jeu-video-avec-unity)
