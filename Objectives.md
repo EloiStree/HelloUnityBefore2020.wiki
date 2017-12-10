@@ -49,7 +49,7 @@ Alexandre Wyns | Chérif Younis | Strée Eloi | Ludovic Mahieu
 
 ## Student
 
-... | ... | ... 
+--- |--- |---
 [BARUDY	Diego](https://www.linkedin.com/in/diego-barudy-65b4a6aa/) | [JARDON	Tristan](https://www.linkedin.com/in/tristan-jardon/) | [GENGLER	Corentin](https://www.linkedin.com/in/corentin-gengler/)    
 [MALET 	François](https://www.linkedin.com/in/maletfrancois/) | [STAES 	Cédric](https://www.linkedin.com/in/staescedric/) | [VALENTE	François](https://www.linkedin.com/in/valentefrancois/)     
 [BADOU 	Shaun](https://www.linkedin.com/in/shaun-badou/) | [HUTTMACHER	Olivier](https://www.linkedin.com/in/olivier-huttmacher-6259b2a8/) | [JANSSENS	François](https://www.linkedin.com/in/fran%C3%A7ois-janssens/)     
