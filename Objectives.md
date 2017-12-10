@@ -21,7 +21,7 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 - Apprendre à travailler en équipe
 - Savoir répondre aux exigences d’un client, d’un public cible ou des standards qualitatifs du marché
 - Apprendre à communiquer autour de son projet / maîtriser le jargon propre au métier
-### Secondaire
+### Objectif Secondaire
 - [Unity Certified Developer](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
 
 ## Contenu de la formation :
