@@ -61,6 +61,10 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 - Business  ([Fishing](http://www.fishingcactus.com/))
 - Présentation des projets , 27 Avril       
 
+#### Unity Certified Developer, Mai (Hors formation)
+- Suivre le cours [Unity Certified  Developer](https://www.udemy.com/unitycert/learn/v4/)
+- Passer la certification à [Waterloo](http://www.academyclass.com/) 
+
 ([A](https://www.linkedin.com/in/wynsalexandre/)) = Alexandre, 
 ([C](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)) = Chérif, 
 ([E](https://www.linkedin.com/in/jamscenter/)) = Eloi, 
