@@ -72,3 +72,11 @@ Expect his workshop as guide showing you where to go and challenging you to prac
 
 ## Fun link
 - [Whick developer are you ?](https://www.chooseyourboss.com/quel_dev_etes_vous#)
+
+
+
+
+### Education par la pratique
+- https://www.youtube.com/watch?v=TvqgrPx6A1w
+- https://youtu.be/zzqkutnrTz8
+- https://www.youtube.com/watch?v=xOnirD1KCA8
