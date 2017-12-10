@@ -41,12 +41,6 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 - Les techniques d’optimisation
 - La création d’un prototype de jeu plus avancé, en équipe
 
-
-## Formateurs
-Alexandre Wyns | Chérif Younis | Strée Eloi | Ludovic Mahieu
---- |--- |--- |--- 
-[![](https://media.licdn.com/media/p/4/000/17a/06e/1da913a.jpg)](https://www.linkedin.com/in/wynsalexandre/)[Alexandre Wyns](https://www.linkedin.com/in/wynsalexandre/) | [![](https://pbs.twimg.com/profile_images/929542711178383360/jpy4qvsI.jpg)](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)[Chérif Younis](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/) | [![](https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/3/000/2a6/1fe/03b2651.jpg)](https://www.linkedin.com/in/jamscenter/)[Strée Eloi](https://www.linkedin.com/in/jamscenter/) | [![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/ludovic-mahieu-03631173/)[Ludovic Mahieu](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
-
 ## Student
 A | B | C 
 --- | --- | ---
@@ -54,3 +48,10 @@ A | B | C
 [MALET 	François](https://www.linkedin.com/in/maletfrancois/) | [STAES 	Cédric](https://www.linkedin.com/in/staescedric/) | [VALENTE	François](https://www.linkedin.com/in/valentefrancois/)     
 [BADOU 	Shaun](https://www.linkedin.com/in/shaun-badou/) | [HUTTMACHER	Olivier](https://www.linkedin.com/in/olivier-huttmacher-6259b2a8/) | [JANSSENS	François](https://www.linkedin.com/in/fran%C3%A7ois-janssens/)     
 [GRANDRY	Rémy](https://www.linkedin.com/in/remygrandry/) | [JAMART	Jérôme](https://www.linkedin.com/in/jeromejamart/) | [LOUITON	Valery](https://www.linkedin.com/in/valery-louiton-455a24153/)
+
+
+
+## Formateurs
+Alexandre Wyns | Chérif Younis | Strée Eloi | Ludovic Mahieu
+--- |--- |--- |--- 
+[![](https://media.licdn.com/media/p/4/000/17a/06e/1da913a.jpg)](https://www.linkedin.com/in/wynsalexandre/)[Alexandre Wyns](https://www.linkedin.com/in/wynsalexandre/) | [![](https://pbs.twimg.com/profile_images/929542711178383360/jpy4qvsI.jpg)](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)[Chérif Younis](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/) | [![](https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/3/000/2a6/1fe/03b2651.jpg)](https://www.linkedin.com/in/jamscenter/)[Strée Eloi](https://www.linkedin.com/in/jamscenter/) | [![](https://media.licdn.com/media/AAIAAQDGAAAAAQAAAAAAAAvcAAAAJDc3OWQ1NjZmLWY4YzEtNDUwMi1hZGJlLWI4ZmNhNWM3YzZkMA.jpg)](https://www.linkedin.com/in/ludovic-mahieu-03631173/)[Ludovic Mahieu](https://www.linkedin.com/in/ludovic-mahieu-03631173/)
