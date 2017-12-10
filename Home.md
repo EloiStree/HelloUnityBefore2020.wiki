@@ -1,7 +1,7 @@
 
 
 
-# Devenir un développeur Unity en 70 jours
+# Devenir un développeur Unity, où commencer ?
 Voici les blocs principaux qui devront être abordés:			
 ## Design
 - [L’industrie du jeu vidéo : Son histoire, ses métiers, son évolution](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23001)
