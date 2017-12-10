@@ -25,43 +25,47 @@ _**Programme:** Le jeu vidéo : son histoire, ses métiers, ses opportunités  -
 - [Unity Certified Developer](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
 
 ### Planning
+([A](https://www.linkedin.com/in/wynsalexandre/)) = Alexandre
+([C](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/)) = Chérif
+([E](https://www.linkedin.com/in/jamscenter/)) = Eloi
+([L](https://www.linkedin.com/in/ludovic-mahieu-03631173/)) = Ludovic 
 #### Initation, 31 Oct
-- Histoire du jeux vieux (A)
-- Découvert de Unity (L)
-- Les bases de C# et du scripting (C)
-- Les découverts de Unity 3D (C)
-- Mini-jeux 2D / 3D / AI (C)
-- Interface Graphique (E)
-- Rotation, Physics & Mesh (E)
-- Création de scripts d'édition (E)
-- Gestion de production (E)
-- TDD et test unitaire (E)
+- Histoire du jeux vieux ([A](https://www.linkedin.com/in/wynsalexandre/))
+- Découvert de Unity ([L](https://www.linkedin.com/in/ludovic-mahieu-03631173/))
+- Les bases de C# et du scripting ([C](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/))
+- Les découverts de Unity 3D ([C](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/))
+- Mini-jeux 2D / 3D / AI ([C](https://www.linkedin.com/in/ch%C3%A9rif-younis-90a24241/))
+- Interface Graphique ([E](https://www.linkedin.com/in/jamscenter/))
+- Rotation, Physics & Mesh ([E](https://www.linkedin.com/in/jamscenter/))
+- Création de scripts d'édition ([E](https://www.linkedin.com/in/jamscenter/))
+- Gestion de production ([E](https://www.linkedin.com/in/jamscenter/))
+- TDD et test unitaire ([E](https://www.linkedin.com/in/jamscenter/))
 #### Noël, 21 Dec
-- Publictation d'un application Android (E)
-- Mise à niveau sur les sujets non abordés (E)
-- Connexion aux API & à REST (E)
-- Méthodes de stockage (E)
-- Pratique à l'aide de Twitch Play (E)
-- AR/VR, Code Refactoring, Game Jam (E)
+- Publictation d'un application Android ([E](https://www.linkedin.com/in/jamscenter/))
+- Mise à niveau sur les sujets non abordés ([E](https://www.linkedin.com/in/jamscenter/))
+- Connexion aux API & à REST ([E](https://www.linkedin.com/in/jamscenter/))
+- Méthodes de stockage ([E](https://www.linkedin.com/in/jamscenter/))
+- Pratique à l'aide de Twitch Play ([E](https://www.linkedin.com/in/jamscenter/))
+- AR/VR, Code Refactoring, Game Jam ([E](https://www.linkedin.com/in/jamscenter/))
 #### Global Game Jam, 26 Jan
-- Unity Analytics, Ads (L)
-- Unity Remote, Cloud (L)
+- Unity Analytics, Ads ([L](https://www.linkedin.com/in/ludovic-mahieu-03631173/))
+- Unity Remote, Cloud ([L](https://www.linkedin.com/in/ludovic-mahieu-03631173/))
 #### Artiste Week, 12 Fév
-- Découvert de Unity pour les artistes (E)
-- Self-study pour les programmeurs (E)
+- Découvert de Unity pour les artistes ([E](https://www.linkedin.com/in/jamscenter/))
+- Self-study pour les programmeurs ([E](https://www.linkedin.com/in/jamscenter/))
 #### Atelier en commun, 18 Fév
-- Game Design (A)
-- Atelier de Game Design (A)
-- Kick off des projets (A)
-- Support Art/Prog (E,M)
-- Self-Study (None,A)
-- Support Art/Prog (E,M)
-- Self-Study (None,A)
-- Game Design Coaching (A)
+- Game Design ([A](https://www.linkedin.com/in/wynsalexandre/))
+- Atelier de Game Design ([A](https://www.linkedin.com/in/wynsalexandre/))
+- Kick off des projets ([A](https://www.linkedin.com/in/wynsalexandre/))
+- Support Art/Prog ([E](https://www.linkedin.com/in/jamscenter/),M)
+- Self-Study (None,[A](https://www.linkedin.com/in/wynsalexandre/))
+- Support Art/Prog ([E](https://www.linkedin.com/in/jamscenter/),M)
+- Self-Study (None,[A](https://www.linkedin.com/in/wynsalexandre/))
+- Game Design Coaching ([A](https://www.linkedin.com/in/wynsalexandre/))
 - Business  (Fishing)
 - Présentation des projets
 
-
+----------------------------------------------
 ## Contenu de la formation :
 - L’industrie du jeu vidéo : Son histoire, ses métiers, son évolution
 - Le game design : Comment conceptualiser son jeu, le structurer, et le présenter à une équipe ou un publisher
