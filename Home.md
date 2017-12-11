@@ -32,7 +32,22 @@
 ### Divers
 - [L’AR (réalité augmentée), de la VR (réalité virtuelle) et de la vidéo 360°](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23015)
 
-
------------------------
 ## Autre matières intéressantes
 - [Visual Studio: Truc & Astuce](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021)	
+
+Le objectif n'est pas de faire un cours complet, mais des points de départ sur des matières à étudier qui toutes mènent vers des "Rabbit Hole".
+![](https://cdn.shopify.com/s/files/1/0728/8277/t/13/assets/promo-4.jpg?14114008189643663229)
+
+## #RTFM & #LMGTFY
+Bien que je suis votre humble guide durant ce cours.     
+N'oubliez pas que je ne suis pas le savoir ultime. Loin de là.   
+Deux notions sont donc très importantes #RTFM & #LMGTFY   
+
+![](http://i2.kym-cdn.com/photos/images/facebook/000/017/668/Mao_RTFM_vectorize_by_cmenghi.png)
+
+Je vous invite à visiter le lien suivant pour comprendre 👍:   
+http://lmgtfy.com/?q=RTFM    
+
+
+
+
