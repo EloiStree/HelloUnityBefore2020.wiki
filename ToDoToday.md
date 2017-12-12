@@ -3,7 +3,7 @@
 # Que faisons nous aujourd'hui
 
 
-# Day 1
+# To Do Today (Day 2)
 ## Objectif:
 - [Facade](https://sourcemaking.com/design_patterns/facade) / [MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development) 
 - Observer / [Listener](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.AddListener.html)
