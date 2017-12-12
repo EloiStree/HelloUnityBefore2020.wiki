@@ -2,7 +2,6 @@
 
 # Que faisons nous aujourd'hui
 
-[Archive](ToDoTodayArchibed)
 
 # To Do Today (Day 2)
 ## Objectif:
@@ -22,8 +21,10 @@
 Bonus: Snippet
 ![](http://www.programering.com/images/remote/ZnJvbT1jbmJsb2dzJnVybD1jbWJ3NXlNNFFUTTJFVE93UVRPd1VUTXdNekwxQUROeEFqTXZFek16Y0ROMDh5WnZ4bVl2MDJiajV5WnZ4bVkwbG1iajV5Y2xkV1l0bDJMdm9EYzBSSGE.jpg)
 
-# Day 1
-## Objectif:
+
+[Archive](ToDoTodayArchibed)
+## Day 1
+### Objectif:
 - [X] ~~[Reigns Like Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)~~
 - [X] ~~[Unity.UI](https://unity3d.com/fr/learn/tutorials/s/user-interface-ui)~~
   - [X] ~~[UI.Button](https://unity3d.com/fr/learn/tutorials/topics/user-interface-ui/ui-button?playlist=17111)~~
