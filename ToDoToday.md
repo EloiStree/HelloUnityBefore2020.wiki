@@ -18,6 +18,8 @@
 - [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) /  OnEnable / OnValidate / Reset / OnDestroy
 - [ExecuteInEditMode](https://docs.unity3d.com/ScriptReference/ExecuteInEditMode.html)
 
+Bonus: Snippet
+
 # Day 1
 ## Objectif:
 - [X] ~~[Reigns Like Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)~~
