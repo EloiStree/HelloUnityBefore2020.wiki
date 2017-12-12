@@ -11,11 +11,11 @@
 - ~~[Inheritance](https://www.tutorialspoint.com/csharp/csharp_inheritance.htm)~~ / [Composite](https://sourcemaking.com/design_patterns/composite) / [UML](https://www.google.be/search?q=uml&oq=uml&aqs=chrome..69i57j35i39j0l4.634j0j4&sourceid=chrome&ie=UTF-8)([Playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92LhFsqilBGs106YrNb6D_R5))
 - [Script Attributes](https://docs.unity3d.com/ScriptReference/SerializeField.html) / [Editor Script](https://docs.unity3d.com/ScriptReference/Editor.html)
 - [Enumerator in Inspector](https://answers.unity.com/questions/41108/switch-case-with-enum.html)
-- ~~[Find()](https://docs.unity3d.com/ScriptReference/GameObject.Find.html) / [GetComponent()](https://docs.unity3d.com/ScriptReference/30_search.html?q=getcomponent) / [SerializedField](https://docs.unity3d.com/ScriptReference/SerializeField.html)
+- ~~[Find()](https://docs.unity3d.com/ScriptReference/GameObject.Find.html) / [GetComponent()](https://docs.unity3d.com/ScriptReference/30_search.html?q=getcomponent) / [SerializedField](https://docs.unity3d.com/ScriptReference/SerializeField.html)~~
 - ~~[GetComponentInChildren()](https://docs.unity3d.com/ScriptReference/Component.GetComponentsInChildren.html)~~
 - ~~[Name](https://docs.unity3d.com/ScriptReference/GameObject.Find.html) / TagScript / [Tag](https://docs.unity3d.com/560/Documentation/Manual/Tags.html) / [Layer](https://docs.unity3d.com/560/Documentation/Manual/Layers.html)~~
 - [Is Object Belong to Layer ?](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html) / [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)
-- [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) /  OnEnable / OnValidate / Reset / OnDestroy
+- ~~[MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)~~ /  ~~OnEnable~~ / OnValidate / ~~Reset~~ / ~~OnDestroy~~
 - [ExecuteInEditMode](https://docs.unity3d.com/ScriptReference/ExecuteInEditMode.html)
 
 #### Bonus:
