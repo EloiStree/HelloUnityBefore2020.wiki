@@ -18,8 +18,17 @@
 - [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) /  OnEnable / OnValidate / Reset / OnDestroy
 - [ExecuteInEditMode](https://docs.unity3d.com/ScriptReference/ExecuteInEditMode.html)
 
-Bonus: Snippet
-![](http://www.programering.com/images/remote/ZnJvbT1jbmJsb2dzJnVybD1jbWJ3NXlNNFFUTTJFVE93UVRPd1VUTXdNekwxQUROeEFqTXZFek16Y0ROMDh5WnZ4bVl2MDJiajV5WnZ4bVkwbG1iajV5Y2xkV1l0bDJMdm9EYzBSSGE.jpg)
+Bonus:
+- ~~Singleton + FlyWeight + Facade~~
+- [Unity MonoBehaviour State](http://www.programering.com/images/remote/ZnJvbT1jbmJsb2dzJnVybD1jbWJ3NXlNNFFUTTJFVE93UVRPd1VUTXdNekwxQUROeEFqTXZFek16Y0ROMDh5WnZ4bVl2MDJiajV5WnZ4bVkwbG1iajV5Y2xkV1l0bDJMdm9EYzBSSGE.jpg)
+- ~~Utilité des [TDD](https://fr.wikipedia.org/wiki/Test_driven_development) & [Facade](http://www.dofactory.com/net/facade-design-pattern)~~
+- Git: ["Je demande de l'aide à un collège"](https://git-scm.com/docs/git-commit) ["le retour en arrière"](https://git-scm.com/docs/git-revert) & ["Patron chiant"](https://git-scm.com/docs/git-branch) & ["Je sais que je vais faire de la merdre"](https://git-scm.com/docs/git-branch)
+Asked:
+- [Snippet](https://www.dotnetperls.com/snippet)
+- [Git Banch](https://git-scm.com/docs/git-branch) 
+- [Git Revert](https://git-scm.com/docs/git-revert)
+- [Exercice pratique de PoolDesign](https://unity3d.com/fr/learn/tutorials/topics/scripting/object-pooling) ("Refusé", "Déja vu")
+
 
 
 # [Archive](ToDoTodayArchibed)
