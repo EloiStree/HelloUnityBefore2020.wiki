@@ -20,9 +20,9 @@
 
 #### Bonus:
 - ~~Singleton + FlyWeight + Facade~~
-- [Unity MonoBehaviour State](http://www.programering.com/images/remote/ZnJvbT1jbmJsb2dzJnVybD1jbWJ3NXlNNFFUTTJFVE93UVRPd1VUTXdNekwxQUROeEFqTXZFek16Y0ROMDh5WnZ4bVl2MDJiajV5WnZ4bVkwbG1iajV5Y2xkV1l0bDJMdm9EYzBSSGE.jpg)
+- ~~[Unity MonoBehaviour State](http://www.programering.com/images/remote/ZnJvbT1jbmJsb2dzJnVybD1jbWJ3NXlNNFFUTTJFVE93UVRPd1VUTXdNekwxQUROeEFqTXZFek16Y0ROMDh5WnZ4bVl2MDJiajV5WnZ4bVkwbG1iajV5Y2xkV1l0bDJMdm9EYzBSSGE.jpg)~~
 - ~~Utilité des [TDD](https://fr.wikipedia.org/wiki/Test_driven_development) & [Facade](http://www.dofactory.com/net/facade-design-pattern)~~
-- Git: ["Je demande de l'aide à un collège"](https://git-scm.com/docs/git-commit) ["le retour en arrière"](https://git-scm.com/docs/git-revert) & ["Patron chiant"](https://git-scm.com/docs/git-branch) & ["Je sais que je vais faire de la merdre"](https://git-scm.com/docs/git-branch)
+- ~~Git: ["Je demande de l'aide à un collège"](https://git-scm.com/docs/git-commit) ["le retour en arrière"](https://git-scm.com/docs/git-revert) & ["Patron chiant"](https://git-scm.com/docs/git-branch) & ["Je sais que je vais faire de la merdre"](https://git-scm.com/docs/git-branch)~~
 #### Asked
 - [Snippet](https://www.dotnetperls.com/snippet)
 - [Git Banch](https://git-scm.com/docs/git-branch) 
