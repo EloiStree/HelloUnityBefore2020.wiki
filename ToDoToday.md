@@ -2,16 +2,33 @@
 
 # Que faisons nous aujourd'hui
 
+
+# Day 1
 ## Objectif:
-- [ ] [Reigns Like Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
-- [X] [Unity.UI](https://unity3d.com/fr/learn/tutorials/s/user-interface-ui)
-  - [X] [UI.Button](https://unity3d.com/fr/learn/tutorials/topics/user-interface-ui/ui-button?playlist=17111)
-  - [X] [Event Trigger](https://youtu.be/3NBYqPAA5Es?t=251) / [Listener](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.AddListener.html)
+- [Facade](https://sourcemaking.com/design_patterns/facade) / [MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development) 
+- Observer / [Listener](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.AddListener.html)
+- [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) / [Json.Net](https://www.assetstore.unity3d.com/en/#!/content/11347)([Source](https://www.newtonsoft.com/json)) / [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)
+- [Inheritance](https://www.tutorialspoint.com/csharp/csharp_inheritance.htm) / [Composite](https://sourcemaking.com/design_patterns/composite) / [UML](https://www.google.be/search?q=uml&oq=uml&aqs=chrome..69i57j35i39j0l4.634j0j4&sourceid=chrome&ie=UTF-8)([Playlist](#))
+- [Script Attributes](https://docs.unity3d.com/ScriptReference/SerializeField.html) / [Editor Script](https://docs.unity3d.com/ScriptReference/Editor.html)
+- [Enumerator in Inspector](https://answers.unity.com/questions/41108/switch-case-with-enum.html)
+- [Find()](https://docs.unity3d.com/ScriptReference/GameObject.Find.html) / [GetComponent()](https://docs.unity3d.com/ScriptReference/30_search.html?q=getcomponent) / [SerializedField](https://docs.unity3d.com/ScriptReference/SerializeField.html)
+- [GetComponentInChildren()](https://docs.unity3d.com/ScriptReference/Component.GetComponentsInChildren.html)
+- [Name](https://docs.unity3d.com/ScriptReference/GameObject.Find.html) / TagScript / [Tag](https://docs.unity3d.com/560/Documentation/Manual/Tags.html) / [Layer](https://docs.unity3d.com/560/Documentation/Manual/Layers.html) 
+- [Is Object Belong to Layer ?](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html) / [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)
+- [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) /  OnEnable / OnValidate / Reset / OnDestroy
+- [ExecuteInEditMode](https://docs.unity3d.com/ScriptReference/ExecuteInEditMode.html)
+
+# Day 1
+## Objectif:
+- [X] ~~[Reigns Like Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)~~
+- [X] ~~[Unity.UI](https://unity3d.com/fr/learn/tutorials/s/user-interface-ui)~~
+  - [X] ~~[UI.Button](https://unity3d.com/fr/learn/tutorials/topics/user-interface-ui/ui-button?playlist=17111)~~
+  - [X] ~~[Event Trigger](https://youtu.be/3NBYqPAA5Es?t=251) / [Listener](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.AddListener.html)~~
   - [ ] [Observer](https://sourcemaking.com/design_patterns/observer) / [Composite](https://sourcemaking.com/design_patterns/composite)
   - [ ] [UI by Inheritance](https://forum.unity.com/threads/extending-ui-button-for-better-mobile-experience.317213/)
   - [ ] [UI Editor](https://answers.unity.com/questions/814870/why-arent-public-variables-shown-in-the-inspector.html)
   - [ ] [MVC / Reusable code](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) 
-  - [ ] [UI.RawImage](https://docs.unity3d.com/ScriptReference/UI.RawImage.html)
+  - [ ] ~~[UI.RawImage](https://docs.unity3d.com/ScriptReference/UI.RawImage.html)~~
 
 
 - [ ] [Delegate](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) / [System.Action](https://forum.unity.com/threads/how-to-use-an-action.339952/) / [UnityEvent](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html)
