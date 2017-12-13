@@ -1,7 +1,27 @@
 
 
 # Que faisons nous aujourd'hui
+## Objectif:
+_Apprendre à manipuler et tourner un object dans un espace 3D_
+- **Challenge: [Katamai](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237007)**
+- Transform.parent
+- [Matrix4x4](https://docs.unity3d.com/ScriptReference/Matrix4x4.html) vs [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) vs [Euler Angle](https://www.youtube.com/watch?v=zc8b2Jo7mno), [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html)
+- Debug.DrawLine(https://docs.unity3d.com/ScriptReference/Debug.DrawLine.html) / C# Friend;
+- Transform.forward / [Vector.Up]() / [Quaternion.identify](https://docs.unity3d.com/ScriptReference/Quaternion.html)
+- Lerp, Slerp, MoveToward / [iTween](https://www.assetstore.unity3d.com/en/#!/content/84)
+- Mathf / Vector.Distance() / Quaternion.Angle()
+- [Vector3.Dot](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html) / [Vector3.Cross](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
+- [Vector3.magnitude](https://docs.unity3d.com/ScriptReference/Vector3-magnitude.html) / [Vector3.normalized](https://docs.unity3d.com/ScriptReference/Vector3-normalized.html) 
 
+- Quaternion.Euler() / Quaternion.euleurangles;
+- Quaternion.Inverse()
+- Quaternion.FromToRotation()
+- Quaternion.Dot();
+
+- Rigidbody.Torque() / Rigidbody.Force() / Rigidbody.AddExplosion() ;
+
+- [C# Avancé](https://openclassrooms.com/courses/programmez-en-oriente-objet-avec-c/notions-avancees-de-poo-en-c-1)
+? [Vector3.RotateTowards](https://docs.unity3d.com/ScriptReference/Vector3.RotateTowards.html)
 
 # To Do Today (Day 2)
 #### Asked
