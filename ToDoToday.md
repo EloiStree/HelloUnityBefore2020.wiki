@@ -15,7 +15,7 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 - [Vector3.magnitude](https://docs.unity3d.com/ScriptReference/Vector3-magnitude.html) / [Vector3.normalized](https://docs.unity3d.com/ScriptReference/Vector3-normalized.html) 
 
 ### Classic
-- Time.deltatime
+- [Time.deltatime](https://docs.unity3d.com/ScriptReference/Time-deltaTime.html)
 - [LookAt](https://docs.unity3d.com/ScriptReference/Transform.LookAt.html)
 - [Rotate](https://docs.unity3d.com/ScriptReference/Transform.Rotate.html)
 - [Translate](https://docs.unity3d.com/ScriptReference/Transform.Translate.html)
@@ -30,11 +30,16 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 
 ### Transform
 - [Transform](https://docs.unity3d.com/ScriptReference/Transform.html)
-- [Position](https://docs.unity3d.com/ScriptReference/Transform.Translate.html) / [LocalPosition / [Space](https://docs.unity3d.com/ScriptReference/Space.html)
+- [Position](https://docs.unity3d.com/ScriptReference/Transform-position.html) / [LocalPosition](https://docs.unity3d.com/ScriptReference/Transform-localPosition.html) / [Space](https://docs.unity3d.com/ScriptReference/Space.html)
 - [InverseTransformVector](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformVector.html)
 - [InverseTransformDirection()](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)  
 - [InverseTransfromPoint()](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html)  
 
+
+### Bonus
+- [LOD](https://docs.unity3d.com/Manual/LevelOfDetail.html)
+- [MeshBaker]()([€](https://www.assetstore.unity3d.com/en/#!/content/5017))
+- [Occlusion Culling](https://docs.unity3d.com/Manual/OcclusionCulling.html)
 
 - [C# Avancé](https://openclassrooms.com/courses/programmez-en-oriente-objet-avec-c/notions-avancees-de-poo-en-c-1)
 ? [Vector3.RotateTowards](https://docs.unity3d.com/ScriptReference/Vector3.RotateTowards.html)
