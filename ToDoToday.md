@@ -4,6 +4,15 @@
 
 
 # To Do Today (Day 2)
+#### Asked
+- Connaissance sur les [Snippet](https://www.dotnetperls.com/snippet)
+- Exercice sur les [Git Banch](https://git-scm.com/docs/git-branch) 
+- Excercie sur le [Git Revert](https://git-scm.com/docs/git-revert)
+- [Exercice pratique de PoolDesign](https://unity3d.com/fr/learn/tutorials/topics/scripting/object-pooling) ("Refusé", "Déja vu")
+
+
+
+# [Archive](ToDoTodayArchibed)
 ## Objectif:
 
 - ~~[Facade](https://sourcemaking.com/design_patterns/facade)~~ / [MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development) 
@@ -15,7 +24,7 @@
 - ~~[Find()](https://docs.unity3d.com/ScriptReference/GameObject.Find.html) / [GetComponent()](https://docs.unity3d.com/ScriptReference/30_search.html?q=getcomponent) / [SerializedField](https://docs.unity3d.com/ScriptReference/SerializeField.html)~~
 - ~~[GetComponentInChildren()](https://docs.unity3d.com/ScriptReference/Component.GetComponentsInChildren.html)~~
 - ~~[Name](https://docs.unity3d.com/ScriptReference/GameObject.Find.html) / TagScript / [Tag](https://docs.unity3d.com/560/Documentation/Manual/Tags.html) / [Layer](https://docs.unity3d.com/560/Documentation/Manual/Layers.html)~~
-- [Is Object Belong to Layer ?](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html) / [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)
+- ~~[Is Object Belong to Layer ?](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html) / [LayerMask](https://docs.unity3d.com/ScriptReference/LayerMask.html)~~
 - ~~[MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)~~ /  ~~OnEnable~~ / OnValidate / ~~Reset~~ / ~~OnDestroy~~
 - [ExecuteInEditMode](https://docs.unity3d.com/ScriptReference/ExecuteInEditMode.html)
 
@@ -28,15 +37,8 @@
 - ~~Utilité des [TDD](https://fr.wikipedia.org/wiki/Test_driven_development) & [Facade](http://www.dofactory.com/net/facade-design-pattern)~~
 - ~~Git: ["Je demande de l'aide à un collège"](https://git-scm.com/docs/git-commit) ["le retour en arrière"](https://git-scm.com/docs/git-revert) & ["Patron chiant"](https://git-scm.com/docs/git-branch) & ["Je sais que je vais faire de la merdre"](https://git-scm.com/docs/git-branch)~~
 - Git CMD  vs SourceTree vs GitHub App vs Dropbox
-#### Asked
-- Connaissance sur les [Snippet](https://www.dotnetperls.com/snippet)
-- Exercice sur les [Git Banch](https://git-scm.com/docs/git-branch) 
-- Excercie sur le [Git Revert](https://git-scm.com/docs/git-revert)
-- [Exercice pratique de PoolDesign](https://unity3d.com/fr/learn/tutorials/topics/scripting/object-pooling) ("Refusé", "Déja vu")
 
 
-
-# [Archive](ToDoTodayArchibed)
 ## Day 1
 ### Objectif:
 - [X] ~~[Reigns Like Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)~~
