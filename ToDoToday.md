@@ -49,6 +49,7 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 - Qa*Qb != Qb*Qa
 - Transform.forward = Camera.main.transform.forward;
 - [dirVector = Quaternion.Inverse(turnRight) * dirVector;](https://forum.unity.com/threads/rotate-vector-by-quaternion.21687/)
+- [previous = Quaternion.Euleur(angleRotation) * currentDirection;](https://forum.unity.com/threads/rotate-vector-by-quaternion.21687/)
 
 
 # To Do Today (Day 2)
