@@ -11,6 +11,9 @@ _Liens temporaires au workshop actuelle_
 ### TeamViewer
 [m59-230-545](http://go.teamviewer.com/v13/m59-230-545)
 
+### Community
+- [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
+
 ---------------------
 # Cours
 - [Table des matières](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/home)       
