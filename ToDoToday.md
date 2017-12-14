@@ -8,7 +8,7 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 - [Rotation Playlist](https://www.youtube.com/watch?v=RqZH-7hlI48&list=PLFAQMlaJo92LC1kmQL8qYWyeS4lxiWZY0)
 - [Transform.parent](https://docs.unity3d.com/ScriptReference/Transform-parent.html) / Transform.GetChildrens
 - [Matrix4x4](https://docs.unity3d.com/ScriptReference/Matrix4x4.html) vs [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) vs [Euler Angle](https://www.youtube.com/watch?v=zc8b2Jo7mno) vs [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html)
-- Debug.DrawLine(https://docs.unity3d.com/ScriptReference/Debug.DrawLine.html) / C# Friend;
+- [Debug.DrawLine](https://docs.unity3d.com/ScriptReference/Debug.DrawLine.html) / C# Friend;
 - Transform.forward / [Vector.Up]() / [Quaternion.identify](https://docs.unity3d.com/ScriptReference/Quaternion.html)
 - Lerp, Slerp, MoveToward / [iTween](https://www.assetstore.unity3d.com/en/#!/content/84)
 - Mathf / Vector.Distance() / Quaternion.Angle()
@@ -36,6 +36,10 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 - [InverseTransformDirection()](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)  
 - [InverseTransfromPoint()](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html)  
 
+### Added
+- [Git Fork](https://help.github.com/articles/fork-a-repo/)
+- [Pair programming]() 
+- [Git Branch]()
 
 ### Bonus
 - [LOD](https://docs.unity3d.com/Manual/LevelOfDetail.html)
@@ -44,7 +48,7 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 
 - [C# Avancé](https://openclassrooms.com/courses/programmez-en-oriente-objet-avec-c/notions-avancees-de-poo-en-c-1)
 ? [Vector3.RotateTowards](https://docs.unity3d.com/ScriptReference/Vector3.RotateTowards.html)
-
+- [Git for Pair Programming](https://youtu.be/usQgAy8YDVA)
 ### Tips and tricks 
 - Qa*Qb != Qb*Qa
 - Transform.forward = Camera.main.transform.forward;
