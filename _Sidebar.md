@@ -8,7 +8,7 @@ _Liens temporaires au workshop actuelle_
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
 - [Discord](https://discord.gg/U4PpdEj)
-- [Attendant Info](Objectives#participants)[(Form)](https://goo.gl/forms/jokceCGHYPCvnsz42)  
+- [Attendant Info ](Objectives#participants)[(Form)](https://goo.gl/forms/jokceCGHYPCvnsz42)  
 ### TeamViewer
 [m59-230-545](http://go.teamviewer.com/v13/m59-230-545)
 
