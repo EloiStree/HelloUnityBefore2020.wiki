@@ -5,6 +5,7 @@ _Liens temporaires au workshop actuelle_
   - [1: 11-15 Février](2017_12_15_ToDoToday)
 - [Attendants Info ](Objectives#participants)
 - [Certification](TF%23024)
+- [Challengers](Challengers)
 
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
