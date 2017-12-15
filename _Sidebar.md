@@ -3,12 +3,12 @@ _Liens temporaires au workshop actuelle_
 - [Objectives](Objectives)     
 => [**To Do Today**](ToDoToday) <=
   - [1: 11-15 Février](2017_12_15_ToDoToday)
+- [Attendants Info ](Objectives#participants)
 - [Certification](TF%23024)
 
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
 - [Discord](https://discord.gg/U4PpdEj)
-- [Attendants Info ](Objectives#participants)
 
 
 
