@@ -8,7 +8,7 @@ _Liens temporaires au workshop actuelle_
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
 - [Discord](https://discord.gg/U4PpdEj)
-- [Attendants Info ](Objectives#participants)[(Register)](https://goo.gl/forms/jokceCGHYPCvnsz42)  
+- [Attendants Info ](Objectives#participants)
 
 
 
@@ -77,6 +77,7 @@ _Liens temporaires au workshop actuelle_
 - [CodinGame](https://www.codingame.com/ide/puzzle/platinum-rift-episode-2)
 
 # Envie d'interagir ?
+- [Subscribe](https://goo.gl/forms/jokceCGHYPCvnsz42)  
 - [Question / Issue](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/issues)
 - [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
