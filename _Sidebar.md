@@ -5,10 +5,17 @@ _Liens temporaires au workshop actuelle_
   - [1: 11-15 Février](2017_12_15_ToDoToday)
 - [Certification](TF%23024)
 
+#### Organisateur
+Technifutur | Fishing Cactus
+--- | ---
+[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/) | [![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)
+
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
 - [Discord](https://discord.gg/U4PpdEj)
 - [Attendant Info ](Objectives#participants)[(Form)](https://goo.gl/forms/jokceCGHYPCvnsz42)  
+
+
 
 ### Community
 - [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
