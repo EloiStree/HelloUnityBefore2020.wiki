@@ -101,16 +101,16 @@ A | B | C
 [GRANDRY	Rémy](https://www.linkedin.com/in/remygrandry/) | [JAMART	Jérôme](https://www.linkedin.com/in/jeromejamart/) | [LOUITON	Valery](https://www.linkedin.com/in/valery-louiton-455a24153/)
 
 ### Git
-- https://github.com/CorentinGengler
-- https://github.com/didztm
-- https://github.com/Exentro
-- https://github.com/Francois19
-- https://github.com/gamedevliege
-- https://github.com/JeromeJ
-- https://github.com/Kenbiesse
-- https://github.com/olygood
-- https://github.com/SlimRyGy
-- https://github.com/Sta-ces
+- [Corentin Gengler](https://github.com/CorentinGengler)
+- [Didztm](https://github.com/didztm)
+- [Exentro](https://github.com/Exentro)
+- [Fancois19](https://github.com/Francois19)
+- [GameDevLiege](https://github.com/gamedevliege)
+- [Jerome](https://github.com/JeromeJ)
+- [Kenbiesse](https://github.com/Kenbiesse)
+- [Olygood](https://github.com/olygood)
+- [SlimRyGy](https://github.com/SlimRyGy)
+- [Sta-ces](https://github.com/Sta-ces)
 
 
 ## Mentors
