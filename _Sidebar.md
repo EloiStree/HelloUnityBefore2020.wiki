@@ -14,6 +14,8 @@ _Liens temporaires au workshop actuelle_
 
 ### Community
 - [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
+- [Brotaru](https://www.facebook.com/bxl.otaru/)
+- [Global Game Jam](https://globalgamejam.org/)
 
 ---------------------
 # Cours
