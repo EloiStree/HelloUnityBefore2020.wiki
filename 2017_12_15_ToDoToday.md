@@ -70,7 +70,7 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 
 - ~~[Facade](https://sourcemaking.com/design_patterns/facade)~~ / [MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development) 
 - ~~Observer / [Listener](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.AddListener.html)~~
-- [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) / [Json.Net](https://www.assetstore.unity3d.com/en/#!/content/11347)([Source](https://www.newtonsoft.com/json)) / [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)
+- ~~[JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html)~~ / [Json.Net](https://www.assetstore.unity3d.com/en/#!/content/11347)([Source](https://www.newtonsoft.com/json)) / [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)
 - ~~[Inheritance](https://www.tutorialspoint.com/csharp/csharp_inheritance.htm)~~ / [Composite](https://sourcemaking.com/design_patterns/composite) / [UML](https://www.google.be/search?q=uml&oq=uml&aqs=chrome..69i57j35i39j0l4.634j0j4&sourceid=chrome&ie=UTF-8)([Playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92LhFsqilBGs106YrNb6D_R5))
 - [Script Attributes](https://docs.unity3d.com/ScriptReference/SerializeField.html) / [Editor Script](https://docs.unity3d.com/ScriptReference/Editor.html)
 - [Enumerator in Inspector](https://answers.unity.com/questions/41108/switch-case-with-enum.html)
