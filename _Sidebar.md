@@ -16,7 +16,7 @@ _Liens temporaires au workshop actuelle_
 - [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
 - [Brotaru](https://www.facebook.com/bxl.otaru/)
 - [Global Game Jam](https://globalgamejam.org/)
-
+- [Ludum Dare](http://ldjam.com/)
 ---------------------
 # Cours
 - [Table des matières](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/home)       
