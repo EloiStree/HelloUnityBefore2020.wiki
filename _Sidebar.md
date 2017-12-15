@@ -63,6 +63,7 @@ _Liens temporaires au workshop actuelle_
 - [Brotaru](https://www.facebook.com/bxl.otaru/)
 - [Global Game Jam](https://globalgamejam.org/)
 - [Ludum Dare](http://ldjam.com/)
+- [Jobs in Belgium](Jobs)
 
 # Formations Unity
 
