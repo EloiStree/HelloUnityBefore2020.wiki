@@ -101,9 +101,9 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
   - [ ] [Observer](https://sourcemaking.com/design_patterns/observer) / [Composite](https://sourcemaking.com/design_patterns/composite)
   - [ ] [UI by Inheritance](https://forum.unity.com/threads/extending-ui-button-for-better-mobile-experience.317213/)
   - [ ] [UI Editor](https://answers.unity.com/questions/814870/why-arent-public-variables-shown-in-the-inspector.html)
-  - [ ] [MVC / Reusable code](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) 
+  - [x ]~~[MVC / Reusable code](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)~~
   - [ ] ~~[UI.RawImage](https://docs.unity3d.com/ScriptReference/UI.RawImage.html)~~
 
 
-- [ ] [Delegate](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) / [System.Action](https://forum.unity.com/threads/how-to-use-an-action.339952/) / [UnityEvent](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html)
+- [ ] [Delegate](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/) / [System.Action](https://forum.unity.com/threads/how-to-use-an-action.339952/) / ~~[UnityEvent](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html)~~
 
