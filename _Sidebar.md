@@ -58,7 +58,7 @@ _Liens temporaires au workshop actuelle_
 ### After work
 - [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
 
-# Community
+# Community / Be
 - [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
 - [Brotaru](https://www.facebook.com/bxl.otaru/)
 - [Global Game Jam](https://globalgamejam.org/)
