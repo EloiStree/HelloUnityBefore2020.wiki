@@ -22,38 +22,38 @@ _Apprendre à manipuler et tourner un object dans un espace 3D_
 - ~~[Translate](https://docs.unity3d.com/ScriptReference/Transform.Translate.html)~~
 ### Quaternion
 - ~~Quaternion.Euler() / Quaternion.euleurangles~~;
-- Quaternion.Inverse()
-- Quaternion.FromToRotation()
+- ~~Quaternion.Inverse()~~
+- ~~Quaternion.FromToRotation()~~
 - Quaternion.Dot(), Quaternion.Cross(), Quaternion.Cross();
 
 ### Rigidbody
-- Rigidbody.Torque() / Rigidbody.Force() / Rigidbody.AddExplosion() ;
+- ~~Rigidbody.Torque() / Rigidbody.Force() / Rigidbody.AddExplosion()~~ ;
 
 ### Transform
-- [Transform](https://docs.unity3d.com/ScriptReference/Transform.html)
-- [Position](https://docs.unity3d.com/ScriptReference/Transform-position.html) / [LocalPosition](https://docs.unity3d.com/ScriptReference/Transform-localPosition.html) / [Space](https://docs.unity3d.com/ScriptReference/Space.html)
+- ~~[Transform](https://docs.unity3d.com/ScriptReference/Transform.html)~~
+- ~~[Position](https://docs.unity3d.com/ScriptReference/Transform-position.html) / [LocalPosition](https://docs.unity3d.com/ScriptReference/Transform-localPosition.html) / [Space](https://docs.unity3d.com/ScriptReference/Space.html)~~
 - [InverseTransformVector](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformVector.html)
 - [InverseTransformDirection()](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)  
-- [InverseTransfromPoint()](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html)  
+- ~~[InverseTransfromPoint()](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html)~~  
 
 ### Added
-- [Git Fork](https://help.github.com/articles/fork-a-repo/)
-- [Pair programming]() 
-- [Git Branch]()
+- [Cours sur Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)
+- ~~[Git Fork](https://help.github.com/articles/fork-a-repo/)~~
+- ~~[Pair programming](https://en.wikipedia.org/wiki/Pair_programming)~~ 
+- ~~[Git Branch](https://git-scm.com/docs/git-branch)~~
 
 ### Bonus
-- [LOD](https://docs.unity3d.com/Manual/LevelOfDetail.html)
+- ~~[LOD](https://docs.unity3d.com/Manual/LevelOfDetail.html)~~
 - [MeshBaker]()([€](https://www.assetstore.unity3d.com/en/#!/content/5017))
 - [Occlusion Culling](https://docs.unity3d.com/Manual/OcclusionCulling.html)
 
 - [C# Avancé](https://openclassrooms.com/courses/programmez-en-oriente-objet-avec-c/notions-avancees-de-poo-en-c-1)
-? [Vector3.RotateTowards](https://docs.unity3d.com/ScriptReference/Vector3.RotateTowards.html)
-- [Git for Pair Programming](https://youtu.be/usQgAy8YDVA)
+
 ### Tips and tricks 
-- Qa*Qb != Qb*Qa
-- Transform.forward = Camera.main.transform.forward;
-- [dirVector = Quaternion.Inverse(turnRight) * dirVector;](https://forum.unity.com/threads/rotate-vector-by-quaternion.21687/)
-- [previous = Quaternion.Euleur(angleRotation) * currentDirection;](https://forum.unity.com/threads/rotate-vector-by-quaternion.21687/)
+- ~~Qa*Qb != Qb*Qa~~
+- ~~Transform.forward = Camera.main.transform.forward;~~
+- ~~[dirVector = Quaternion.Inverse(turnRight) * dirVector;](https://forum.unity.com/threads/rotate-vector-by-quaternion.21687/)~~
+- ~~[previous = Quaternion.Euleur(angleRotation) * currentDirection;](https://forum.unity.com/threads/rotate-vector-by-quaternion.21687/)~~
 
 
 # To Do Today (Day 2)
