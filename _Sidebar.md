@@ -5,10 +5,6 @@ _Liens temporaires au workshop actuelle_
   - [1: 11-15 Février](2017_12_15_ToDoToday)
 - [Certification](TF%23024)
 
-#### Organisateur
-[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/)       
-[![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)      
-
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
 - [Discord](https://discord.gg/U4PpdEj)
@@ -16,11 +12,12 @@ _Liens temporaires au workshop actuelle_
 
 
 
-### Community
-- [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
-- [Brotaru](https://www.facebook.com/bxl.otaru/)
-- [Global Game Jam](https://globalgamejam.org/)
-- [Ludum Dare](http://ldjam.com/)
+
+
+#### Organisateurs
+[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/)       
+[![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)      
+
 ---------------------
 # Cours
 - [Table des matières](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/home)       
@@ -59,6 +56,12 @@ _Liens temporaires au workshop actuelle_
 ### After work
 - [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
 
+# Community
+- [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
+- [Brotaru](https://www.facebook.com/bxl.otaru/)
+- [Global Game Jam](https://globalgamejam.org/)
+- [Ludum Dare](http://ldjam.com/)
+
 # Formations Unity
 
 - [Unity Tutorials](https://unity3d.com/fr/learn/tutorials)
@@ -74,8 +77,7 @@ _Liens temporaires au workshop actuelle_
 - [CodinGame](https://www.codingame.com/ide/puzzle/platinum-rift-episode-2)
 
 # Envie d'interagir ?
-- [Question](https://goo.gl/forms/3oDXbP3MM4pjPsmJ2)
-- [Blague](https://goo.gl/forms/pk0GokGLps7SM4eC2)
+- [Question / Issue](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/issues)
 - [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 # Source de ce cours
