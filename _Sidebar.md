@@ -42,6 +42,7 @@ _Liens temporaires au workshop actuelle_
   P. [Création en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)       
   Z. [Certification](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)  
    
+- [Playlist](Playlist)
 ### Autres Matières
 - [Installation & Software](Setup) 
 - [Publish your creation](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23025)
