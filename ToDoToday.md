@@ -9,26 +9,26 @@ _Un artiste crée ses propres outils_
 Cours: [Edition interface](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014)
 # Junior
 - Créez un class Life réutilisable représentant les vies d'un personnage de jeu
- - [Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm) xor [Propriété](https://www.tutorialspoint.com/csharp_online_training/c_properties.asp)
- - [Attribut](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
- - [Enumeration](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#enumeration)
- - [MonoBehaviour Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#monobehaviour-editor)
- - [UnityEvent](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#unityevent)
- - [Serializable](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#systemserializable)
- - [Inspector Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#inspector-edition)
- - [Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008#clean-code)
- - [UnityPackage](https://docs.unity3d.com/Manual/AssetPackages.html)
- - Créer un Toolbox personnel sous Git
+  - [Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm) xor [Propriété](https://www.tutorialspoint.com/csharp_online_training/c_properties.asp)
+  - [Attribut](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
+  - [Enumeration](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#enumeration)
+  - [MonoBehaviour Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#monobehaviour-editor)
+  - [UnityEvent](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#unityevent) / [Delegate](https://openclassrooms.com/forum/sujet/qui-peut-me-clarifier-les-delegues)
+  - [Serializable](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#systemserializable)
+  - [Inspector Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#inspector-edition)
+  - [Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008#clean-code)
+  - [UnityPackage](https://docs.unity3d.com/Manual/AssetPackages.html)
+  - Créer un Toolbox personnel sous Git
 - Créez un fenêtre dans l'éditeur Unity permettant de voir les êtres vivant dans la scène.
- - [Lancez une fenêtre depuis un menu](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#menu-edition)
- - [Créez une fenêtre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#window-edition)
- - [Affichez des informations](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#window-edition-option)
- - Trier les êtres vivants par Joueur, Neutre, Allier, Ennemi
+  - [Lancez une fenêtre depuis un menu](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#menu-edition)
+  - [Créez une fenêtre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#window-edition)
+  - [Affichez des informations](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#window-edition-option)
+  - Trier les êtres vivants par Joueur, Neutre, Allier, Ennemi
 - [Créez un snippet pour visual](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021#snippet)
 - [Soumettre un code sur l'asset store](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23025#asset-store)
 
 # Expert Challenge
-- Créez un interface d'utilisation pour la class vie.
+- Créez un interface C# d'utilisation pour la class vie avant de commencer.
 - Créez un Facade permettant de trier les êtres vivant par nombre de vie, Proximité du joueur, Difficulté (Boss, Tank, Assassin, Egal, minimon ...) (Voir [LinQ](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23007#linq))
 - Créer une option Focus permettant à la caméra de l'éditeur de focaliser l'être vivant sélectionné.
 - Afficher les vies des éléments en jeu par dessus la fenêtre de l'éditeur
