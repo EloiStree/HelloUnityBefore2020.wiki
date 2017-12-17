@@ -6,7 +6,9 @@ _Un artiste crée ses propres outils_
 [![](https://static.boredpanda.com/blog/wp-content/uploads/2017/01/spray-paint-art-planets-leaf-skech-fb.png)](https://youtu.be/kp_vi1vFW6s?t=547)
 [Outils d'artiste](http://e-cours-arts-plastiques.com/les-etonnants-outils-et-machines-des-artistes/) - [Painting Pattern](https://youtu.be/gHT1d4Esoxg?t=585) - [Spray Painting](https://youtu.be/kp_vi1vFW6s?t=547)
 
-Cours: [Edition interface](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014)
+Cours: 
+- [Edition interface](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014)
+- [Example to Fork](https://github.com/JamsCenter/2017_12_16_EditorExploration)
 # Junior
 - Créez un class Life réutilisable représentant les vies d'un personnage de jeu
   - [Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm) xor [Propriété](https://www.tutorialspoint.com/csharp_online_training/c_properties.asp)
