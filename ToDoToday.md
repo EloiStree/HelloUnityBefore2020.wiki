@@ -3,9 +3,38 @@
 # Que faisons nous aujourd'hui
 ## Objectif
 _Un artiste crée ses propres outils_              
+[![](https://static.boredpanda.com/blog/wp-content/uploads/2017/01/spray-paint-art-planets-leaf-skech-fb.png)](https://youtu.be/kp_vi1vFW6s?t=547)
 [Outils d'artiste](http://e-cours-arts-plastiques.com/les-etonnants-outils-et-machines-des-artistes/) - [Painting Pattern](https://youtu.be/gHT1d4Esoxg?t=387) - [Spray Painting](https://youtu.be/kp_vi1vFW6s?t=547)
 
+Cours: [Edition interface](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014)
+# Junior
+- Créez un class Life réutilisable représentant les vies d'un personnage de jeu
+ - [Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm) xor [Propriété](https://www.tutorialspoint.com/csharp_online_training/c_properties.asp)
+ - [Attribut](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
+ - [Enumeration](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#enumeration)
+ - [MonoBehaviour Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#monobehaviour-editor)
+ - [UnityEvent](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#unityevent)
+ - [Serializable](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#systemserializable)
+ - [Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008#clean-code)
+ - [UnityPackage](https://docs.unity3d.com/Manual/AssetPackages.html)
+ - Créer un Toolbox personnel sous Git
+- Créez un fenêtre dans l'éditeur Unity permettant de voir les êtres vivant dans la scène.
+ - [Lancez une fenêtre depuis un menu[
+ - Créez une fenêtre
+ - Affichez des informations
+ - Trier les êtres vivants par Joueur, Neutre, Allier, Ennemi
+- Créez un snippet pour visual
+- [Soumettre un code sur l'asset store](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23025#asset-store)
+
+# Expert Challenge
+- Créez un interface d'utilisation pour la class vie.
+- Créez un Facade permettant de trier les êtres vivant par nombre de vie, Proximité du joueur, Difficulté (Boss, Tank, Assassin, Egal, minimon ...)
+- Créer une option Focus permettant à la caméra de l'éditeur de focaliser l'être vivant sélectionné.
+- Afficher les vies des éléments en jeu par dessus la fenêtre de l'éditeur
+
+
 ------------------------------------    
-Prochaine mise à jours le 17 décembre 2017.        
-Trouvez la semaine précédente ici: [11-15 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_15_ToDoToday)       
+# Précédemment
+- [ ] Week #2: [18-21 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_21_ToDoToday)       
+- [X] Week #1: [11-15 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_15_ToDoToday)       
 
