@@ -7,7 +7,7 @@ _Liens temporaires au workshop actuelle_
 - [Certification](TF%23024)
 
 TeamViewer:      
-[https://go.teamviewer.com/v13/m36783995](m36-783-995)
+[m36-783-995](https://go.teamviewer.com/v13/m36783995)
 
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
