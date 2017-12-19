@@ -9,12 +9,12 @@ _Un artiste crée ses propres outils_
 Cours: [Edition interface](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014) ([Eloi example](https://github.com/JamsCenter/2017_12_16_EditorExploration))
 # Junior
 - Créez un class Life réutilisable représentant les vies d'un personnage de jeu
-  - [Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm) xor [Propriété](https://www.tutorialspoint.com/csharp_online_training/c_properties.asp)
-  - [Attribut](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)
-  - [Enumeration](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#enumeration)
-  - [MonoBehaviour Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#monobehaviour-editor)
-  - [UnityEvent](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#unityevent) / [Delegate](https://openclassrooms.com/forum/sujet/qui-peut-me-clarifier-les-delegues)
-  - [Serializable](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#systemserializable)
+  - ~~[Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm) xor [Propriété]~~(https://www.tutorialspoint.com/csharp_online_training/c_properties.asp)
+  - ~~[Attribut](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#attributes)~~
+  - ~~[Enumeration](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#enumeration)~~
+  - ~~[MonoBehaviour Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#monobehaviour-editor) / OnValiate()~~
+  - ~~[UnityEvent](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#unityevent)~~ / [Delegate](https://openclassrooms.com/forum/sujet/qui-peut-me-clarifier-les-delegues)
+  - ~~[Serializable](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#systemserializable)~~
   - [Inspector Editor](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23014#inspector-edition)
   - [Clean Code](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23008#clean-code)
   - [UnityPackage](https://docs.unity3d.com/Manual/AssetPackages.html)
