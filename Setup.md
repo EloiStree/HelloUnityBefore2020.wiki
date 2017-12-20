@@ -5,8 +5,9 @@
 
 
 ## Android tools
-- [Android Studio](https://developer.android.com/studio/index.html?gclid=Cj0KCQiAsK7RBRDzARIsAM2pTZ-d6uZMnEVlOXs_jz_aVljUeyU96XidCVN875ulh2Za2sRBouIIaeAaAnmAEALw_wcB)
-- [Java Developer Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [Installez Java Developper Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [Installez Android Studio](https://developer.android.com/studio/index.html?gclid=Cj0KCQiAsK7RBRDzARIsAM2pTZ-d6uZMnEVlOXs_jz_aVljUeyU96XidCVN875ulh2Za2sRBouIIaeAaAnmAEALw_wcB)
+- [Installez SDK Platform Offline](https://androidsdkoffline.blogspot.be/p/android-sdk-platform-tools.html)
 
 # Artists Tools
 ## 3D
