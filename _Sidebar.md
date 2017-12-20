@@ -59,6 +59,7 @@ TeamViewer:
 - [Crappy Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237009)
 - [Twitch Play](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237010)
 - [70 FPS](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237012)
+- [Vuforia Screen Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013)
 ### After work
 - [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
 
