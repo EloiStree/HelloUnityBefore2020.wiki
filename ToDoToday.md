@@ -1,7 +1,21 @@
 
 
 # Que faisons-nous aujourd'hui
-## Objective
+## Day 4
+- Bilan sur le travail d'équpe du Challenge
+  - Scrum intro (Task, Risk, Time, Priority) 
+  - Eviter le code spaghetti 
+  - Clean Code
+- ~~Installer et configurer Android~~
+- ~~Hello Android pour Unity~~
+  - ~~Input.touchCount~~ / ~~Input.touches[..].position~~
+  - ~~#if UNITY_ANDROID && !UNITY_EDITOR ... #else ... #endif~~
+  - ~~Input.acceleration~~ / ~~Input.gyro~~ 
+  - ~~Input.gyro.enabled~~ / ~~Input.campass.enabled~~
+  - Input.location.lastData.latitude 
+- ~~Introduction à l'AR et la VR~~
+
+## Day 3
 Challenge: [Camera Drive Development](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237008)
 - ~~Savoir créer une fenêtre d'interface de qualité~~
 - ~~Savoir stocker des données temporaires de l'interface~~
