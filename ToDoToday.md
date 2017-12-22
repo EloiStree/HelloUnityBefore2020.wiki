@@ -3,12 +3,12 @@
 # Que faisons-nous aujourd'hui
 ## Objective
 Challenge: [Camera Drive Development](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237008)
-- Savoir créer une fenêtre d'interface de qualité
-- Savoir stocker des données temporaires de l'interface
-- Googler le web sur des sujets spécifiques à Unity Editor
-  - Manipuler la caméra de l'éditeur
+- ~~Savoir créer une fenêtre d'interface de qualité~~
+- ~~Savoir stocker des données temporaires de l'interface~~
+- ~~Googler le web sur des sujets spécifiques à Unity Editor~~
+  - ~~Manipuler la caméra de l'éditeur~~
   - S'abonner au PlayMode
-  - Enregistrer un rendu d'une caméra en image
+  - ~~Enregistrer un rendu d'une caméra en image~~
   - ...
 - Créer un asset à destination de l'asset store
 - Rendre son code utilisable à des inconnus.
