@@ -30,6 +30,6 @@ In coming
 - [X] Week #1: [11-15 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_15_ToDoToday):2D UI /3D Game & Rotation
 ## Précédemment
 
-- Cherif Weeks([16 nov - 1 dec]()): Initation au C# via Unity & Initiation à Unity
-- Ludo Week([10 - 13 nov]()): Hello Unity 
-- Alex Week([31 oct-8 nov]()): Les bases du Game Design
+- Cherif Weeks ([16 nov - 1 dec]()): Initation au C# via Unity & Initiation à Unity
+- Ludo Week ([10 - 13 nov]()): Hello Unity 
+- Alex Week ([31 oct-8 nov]()): Les bases du Game Design
