@@ -2,6 +2,7 @@
 ## Objectif:
 - ~~Installer et configurer Android~~
 - Hello Android pour Unity / Builder
+- Android connected profiler
 - Input.touchCount / Input.touches[..].position
 - #if UNITY_ANDROID && !UNITY_EDITOR ... #else ... #endif
 - Input.acceleration / Input.gyro
@@ -9,7 +10,6 @@
 - Input.location.lastData.latitude
 - Créer un compte google développeur
 - Publier un application sur le store
-
 
 ### Bonus 
  - [Touch Gestures for Unity](https://assetstore.unity.com/packages/tools/input-management/fingers-touch-gestures-for-unity-41076)
