@@ -1,8 +1,5 @@
-
-
 # Que faisons-nous aujourd'hui
 ## Objectif:
-In coming
 - ~~Installer et configurer Android~~
 - Hello Android pour Unity / Builder
 - Input.touchCount / Input.touches[..].position
@@ -14,16 +11,15 @@ In coming
 - Publier un application sur le store
 
 
-# Bonus 
+### Bonus 
  - [Touch Gestures for Unity](https://assetstore.unity.com/packages/tools/input-management/fingers-touch-gestures-for-unity-41076)
  - [Android Ultimate](https://www.assetstore.unity3d.com/en/#!/content/38872) / [Android Googies](https://assetstore.unity.com/packages/tools/integration/android-native-goodies-pro-67473)
 
-## Secondaire  Clean Code
-
+### Parallèle
+- Fixer la maîtrise de C#
+- Lecture de clean code
 
 ------------------------------------    
-
-
 
 # Précédemment
 - [x] Week #2: [18-21 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_21_ToDoToday): Editer Unity       
