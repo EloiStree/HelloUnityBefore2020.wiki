@@ -8,6 +8,12 @@
 - [Input.acceleration](https://docs.unity3d.com/ScriptReference/Input-acceleration.html) / [Input.gyro](https://docs.unity3d.com/ScriptReference/Input-gyro.html)
 - [Input.gyro.enabled](https://docs.unity3d.com/ScriptReference/Input-gyro.html) / [Input.compass.enabled](https://docs.unity3d.com/ScriptReference/Compass-enabled.html)
 - [Input.location.lastData.latitude](https://docs.unity3d.com/ScriptReference/LocationService.Start.html)
+
+- Unity Remote
+- Connected profiler
+- Wifi compiling
+ 
+
 - Créer un compte google développeur [w:blog](https://blog.goodbarber.com/fr/Comment-ouvrir-un-compte-developpeur-Google-Play_a295.html)
 - Publier un application sur le store [v:Playlist](https://www.youtube.com/watch?v=4eJ13SpxqeM&list=PLFAQMlaJo92LnmK4ddBgMTKydjmnGyX_d)
 
