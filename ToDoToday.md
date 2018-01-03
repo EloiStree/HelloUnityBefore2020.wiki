@@ -1,15 +1,15 @@
 # Que faisons-nous aujourd'hui
 ## Objectif:
-- ~~Installer et configurer Android~~
-- Hello Android pour Unity / Builder
-- Android connected profiler
-- Input.touchCount / Input.touches[..].position
-- #if UNITY_ANDROID && !UNITY_EDITOR ... #else ... #endif
-- Input.acceleration / Input.gyro
-- Input.gyro.enabled / Input.compass.enabled
-- Input.location.lastData.latitude
-- Créer un compte google développeur
-- Publier un application sur le store
+- ~~Installer et configurer Android~~ [M](https://docs.unity3d.com/540/Documentation/Manual/android-sdksetup.html)
+- Hello Android pour Unity 
+- Android connected profiler [M](https://docs.unity3d.com/540/Documentation/Manual/Profiler.html)
+- [Input.touchCount](https://docs.unity3d.com/ScriptReference/Input-touchCount.html) / [Input.touches[..].position](https://docs.unity3d.com/ScriptReference/Input.GetTouch.html) 
+- [#if UNITY_ANDROID && !UNITY_EDITOR ... #else ... #endif](https://docs.unity3d.com/Manual/PlatformDependentCompilation.html)
+- [Input.acceleration](https://docs.unity3d.com/ScriptReference/Input-acceleration.html) / [Input.gyro](https://docs.unity3d.com/ScriptReference/Input-gyro.html)
+- [Input.gyro.enabled](https://docs.unity3d.com/ScriptReference/Input-gyro.html) / [Input.compass.enabled](https://docs.unity3d.com/ScriptReference/Compass-enabled.html)
+- [Input.location.lastData.latitude](https://docs.unity3d.com/ScriptReference/LocationService.Start.html)
+- Créer un compte google développeur [w:blog](https://blog.goodbarber.com/fr/Comment-ouvrir-un-compte-developpeur-Google-Play_a295.html)
+- Publier un application sur le store [v:Playlist](https://www.youtube.com/watch?v=4eJ13SpxqeM&list=PLFAQMlaJo92LnmK4ddBgMTKydjmnGyX_d)
 
 ### Bonus 
  - [Touch Gestures for Unity](https://assetstore.unity.com/packages/tools/input-management/fingers-touch-gestures-for-unity-41076)
