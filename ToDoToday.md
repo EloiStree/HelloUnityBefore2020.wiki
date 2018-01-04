@@ -4,6 +4,12 @@
 - Programmer en équipe de trois le Gameplay sous Android
 - Publier l'application sur le store
 
+## Team
+- [Git](https://github.com/SlimRyGy/ReignsLike) - [App](https://play.google.com/apps/testing/be.First.OverReign): Rémy, Tristan, Jérome
+- [Git]() - [App](): Cédric, Francois J, Diego
+- [Git]() - [App](): Francais M, Oliver, Valery
+- [Git]() - [App](): Neil, Corentin
+
 
 # Day 1
 ## Objectif:
