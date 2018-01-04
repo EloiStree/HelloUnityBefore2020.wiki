@@ -1,5 +1,12 @@
 # Que faisons-nous aujourd'hui
 ## Objectif:
+- Définir une idée de jeu très simple
+- Programmer en équipe de trois le Gameplay sous Android
+- Publier l'application sur le store
+
+
+# Day 1
+## Objectif:
 - ~~Installer et configurer Android~~ [M](https://docs.unity3d.com/540/Documentation/Manual/android-sdksetup.html)
 - Hello Android pour Unity 
 - Android connected profiler [M](https://docs.unity3d.com/540/Documentation/Manual/Profiler.html)
