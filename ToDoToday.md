@@ -3,7 +3,8 @@
 # Day 3
 - Vuforia: https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013
   - Fork Deck AR : https://github.com/JamsCenter/2017_12_29_DeckAR
-  - Créer un compte
+  - Créer un compte : https://developer.vuforia.com/downloads/sdk
+  - Télécharger Vuforia Core Sample: https://www.assetstore.unity3d.com/en/#!/content/99026
   - Ajouter un image tracker
   - Installer le package Vuforia
   - Installer votre database
