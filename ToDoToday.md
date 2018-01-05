@@ -20,8 +20,8 @@
 
 ## Team
 - [Git](https://github.com/SlimRyGy/ReignsLike) - [App](https://play.google.com/apps/testing/be.First.OverReign): Rémy, Tristan, Jérome
-- [Git](https://github.com/Sta-ces/Pac-Man) - [App](#): Cédric, Francois J, Diego
-- [Git](#) - [App](https://play.google.com/apps/testing/be.unborn.rollingball): Francais M, Oliver, Valery
+- [Git](https://github.com/Sta-ces/Pac-Man) - [App](#): Cédric, François J, Diego
+- [Git](#) - [App](https://play.google.com/apps/testing/be.unborn.rollingball): François M, Oliver, Valery
 - [Git](#) - [App](#): Neil, Corentin
 
 
