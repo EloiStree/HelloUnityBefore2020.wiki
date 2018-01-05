@@ -1,4 +1,18 @@
 # Que faisons-nous aujourd'hui
+
+# Day 3
+- Vuforia: https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013
+ - Fork Deck AR : https://github.com/JamsCenter/2017_12_29_DeckAR
+ - Créer un compte
+ - Ajouter un image tracker
+ - Installer le package Vuforia
+ - Installer votre database
+ - Utiliser Vuforia sample 
+ - Créer un jeu 
+- C# last chance
+
+
+# Day 2
 ## Objectif:
 - Définir une idée de jeu très simple
 - Programmer en équipe de trois le Gameplay sous Android
