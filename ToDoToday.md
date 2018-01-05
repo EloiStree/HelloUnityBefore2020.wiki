@@ -15,6 +15,8 @@
   - C'est quoi la différence entre Variable et propriété ?
   - C'est quoi un constructeur ?
   - C'est quoi un enumération ?
+  - Cela veut dire quoi encapsuler ?
+  - C'est quoi un if (..){} ?
   - C'est quoi la différence entre un constructeur et une méthode ?
   - C'est quoi une class static ?
   - C'est quoi une méthode static ?
@@ -27,18 +29,36 @@
   - C'est quoi la différence entre (GameObject) MaClass et MaClass as (GamObject)?
   - C'est quoi la surcharge des opérateurs ?
   - Pourquoi c'est un problème si ma classe s'appelle public class éloignée {} ?
+  - C'est quoi un if (..){} ? 
+  - La différence entre while / for / foreach ?
+  - C'est quoi la différence entre une liste et un tableau ?
+  - C'est quoi un Destructeur ?
+  - C'est quoi un garbedge collector ?
+  - C'est quoi un namespace {} ?
+  - C'est quoi un les Preprocessors : #if #elseif #endif
+  - Comment écrire un Fichier ?
+  - C'est quoi une class Générique public class MaClass<A>{} ?
 
 
-Les classics
- - C'est quoi.. ?
-  - Un for
-  -   - 
-  - 
-  - 
-v
+Les Good to know
+ - C'est quoi.. 
+  - string.format ?
+  - DataTime ?
+  - Equal / ToString / == operator ?
+  - C'est quoi un opérateur ? [M](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)
+  - C'est quoi la surcharge d'un opérateur ? [M](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/overloadable-operators)
+  - Exception vs assertion ?
+  - C'est quoi la différence entre structure et class ?
+  - C'est quoi un constructeur static ?
 
+Les must know later
+ - C'est quoi Linq ?
+ - c'est quoi le [Regex](https://www.tutorialspoint.com/csharp/csharp_regular_expressions.htm) ?
 
+Les trucs dans Unity
+- C'est quoi ?
   - Pourquoi on initialize pas les constructeurs avec Unity ?
+  - C'est quoi la différence entre un Thread et les Coroutines ?
 
 # Day 2
 ## Objectif:
