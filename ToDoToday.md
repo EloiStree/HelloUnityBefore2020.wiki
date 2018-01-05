@@ -1,6 +1,7 @@
 # Que faisons-nous aujourd'hui
 
 # Day 3
+![](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/blob/master/WebRef/Image/RickAndMorty/RickPortal2_5120x2880.jpg?raw=true)
 - Vuforia: https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013
   - Fork Deck AR : https://github.com/JamsCenter/2017_12_29_DeckAR
   - Créer un compte : https://developer.vuforia.com/downloads/sdk
