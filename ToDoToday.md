@@ -11,8 +11,34 @@
   - Installer votre database
   - Utiliser Vuforia sample 
   - Créer un jeu 
-- C# last chance
+- C# Révision
+  - C'est quoi la différence entre Variable et propriété ?
+  - C'est quoi un constructeur ?
+  - C'est quoi un enumération ?
+  - C'est quoi la différence entre un constructeur et une méthode ?
+  - C'est quoi une class static ?
+  - C'est quoi une méthode static ?
+  - C'est quoi un délégué ? 
+  - C'est quoi l'héritage en C# ?
+  - C'est quoi un interface ?
+  - C'est quoi une classe abstraite?
+  - C'est quoi le mot clé: override, virtual, new ?
+  - Comment ont utilise un interface ?
+  - C'est quoi la différence entre (GameObject) MaClass et MaClass as (GamObject)?
+  - C'est quoi la surcharge des opérateurs ?
+  - Pourquoi c'est un problème si ma classe s'appelle public class éloignée {} ?
 
+
+Les classics
+ - C'est quoi.. ?
+  - Un for
+  -   - 
+  - 
+  - 
+v
+
+
+  - Pourquoi on initialize pas les constructeurs avec Unity ?
 
 # Day 2
 ## Objectif:
