@@ -8,7 +8,7 @@
 
 Savoir importé les assets des artistes
   - ~~Animation des assets~~
-  - Ajuster la taille d'un texture (Paint, Grimp, [Pixlr](https://pixlr.com/editor/))
+  - Ajuster la taille d'un texture (Paint, Gimp, [Pixlr](https://pixlr.com/editor/))
   - Ajuster la taille d'un son [Audiacity](https://audacity.fr.softonic.com/)
   - Ajuster le level d'un son [Audiacity](https://audacity.fr.softonic.com/)
   - Savoir importer tout type de modèle 3D [Blocks](https://poly.google.com/) - [Tilt Brush Models](https://sketchfab.com/models/371a3e2528ab4e07b81b6b4c7aaff574) - [3D from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/18705)
