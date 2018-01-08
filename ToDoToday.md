@@ -8,13 +8,14 @@
 
 Savoir importé les assets des artistes
   - ~~Animation des assets~~
-  - Ajuster la taille d'un texture
-  - Ajuster la taille d'un son
-  - Ajuster le level d'un son
-  - Ajuster un point de pivot d'un modèle 3D
-  - Savoir faire la différence entre UV & Vertex Color
-  - Savoir de quoi est composé un objet 3D
-  - Créer et manipuler les particules systèmes
+  - Ajuster la taille d'un texture (Paint, Grimp, [Pixlr](https://pixlr.com/editor/))
+  - Ajuster la taille d'un son [Audiacity](https://audacity.fr.softonic.com/)
+  - Ajuster le level d'un son [Audiacity](https://audacity.fr.softonic.com/)
+  - Savoir importer tout type de modèle 3D [Blocks](https://poly.google.com/) - [Tilt Brush Models](https://sketchfab.com/models/371a3e2528ab4e07b81b6b4c7aaff574) - [3D from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/18705)
+  - Ajuster un point de pivot d'un modèle 3D [Blender](https://www.blender.org/)
+  - Savoir faire la différence entre UV & Vertex Color [Blog](https://forum.unity.com/threads/standard-shader-with-vertex-colors.316529/)
+  - Savoir de quoi est composé un objet 3D: Vertex, Vertice, Mesh, Texture, Material, UV, Normal, Shader.
+  - Créer et manipuler les particules systèmes / Savoir ajuster une particule depuis l'asset store
   - Importer et utiliser des shader ([Tilt Brush](https://github.com/googlevr/tilt-brush-toolkit/releases) - [Vertex Color](#))
   - Physics Material
 
