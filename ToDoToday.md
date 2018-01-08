@@ -15,7 +15,7 @@ Savoir importé les assets des artistes
   - Ajuster un point de pivot d'un modèle 3D [Blender](https://www.blender.org/)
   - Savoir faire la différence entre UV & Vertex Color [Blog](https://forum.unity.com/threads/standard-shader-with-vertex-colors.316529/)
   - Savoir de quoi est composé un objet 3D: Vertex, Vertice, Mesh, Texture, Material, UV, Normal, Shader.
-  - Créer et manipuler les particules systèmes / Savoir ajuster une particule depuis l'asset store
+  - ~~Créer et manipuler les particules systèmes / Savoir ajuster une particule depuis l'asset store~~
   - Importer et utiliser des shader ([Tilt Brush](https://github.com/googlevr/tilt-brush-toolkit/releases) - [Vertex Color](#))
   - Physics Material
 
