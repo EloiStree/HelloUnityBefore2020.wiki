@@ -31,8 +31,11 @@ Level stream
 ------------------------------------    
 
 # Précédemment
-- [x] Week #2: [18-21 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_21_ToDoToday): Editer Unity       
-- [X] Week #1: [11-15 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_15_ToDoToday):2D UI /3D Game & Rotation
+
+- [x] Week #3:[3: 3-5 Janvier](2018_01_05_ToDoToday)
+- [x] Week #2: [18-21 décembre](2017_12_21_ToDoToday): Editer Unity       
+- [X] Week #1: [11-15 décembre](2017_12_15_ToDoToday):2D UI /3D Game & Rotation
+
 ## 404
 
 - Cherif Weeks ([16 nov - 1 dec]()): Initation au C# via Unity & Initiation à Unity
