@@ -19,6 +19,20 @@ Savoir importé les assets des artistes
   - Importer et utiliser des shader ([Tilt Brush](https://github.com/googlevr/tilt-brush-toolkit/releases) - [Vertex Color](#))
   - Physics Material
 
+## Challenge
+- Créer un niveau FPS tutoiral en Unity en équipe de deux.
+  - Un menu de début
+  - Une scène principale
+  - Des niveaux chargé en Asynchrone
+  - Un game over
+- Dans la scène importé, il doit y avoir:
+  - Du son
+  - Des assets 3D depuis https://poly.google.com/
+  - Des assets 3D depuis https://sketchfab.com/
+  - Créer un cube colorié dans la scène 
+  - Créer un cube colorié à l'aide de Vertex
+
+
 Level stream
 - Menu -> Level 1 -> Page de chargement -> Level 2
 - Chargement progressif des niveaux ([Async](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.LoadSceneAsync.html))
