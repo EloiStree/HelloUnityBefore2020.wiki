@@ -20,6 +20,9 @@ Savoir importé les assets des artistes
   - Physics Material
 
 ## Challenge
+
+[Exemple de l'exercice](https://www.youtube.com/watch?v=W30CHkGhRY8)     
+
 - Créer un niveau FPS tutoiral en Unity en équipe de deux.
   - Un menu de début
   - Une scène principale
@@ -31,6 +34,7 @@ Savoir importé les assets des artistes
   - Des assets 3D depuis https://sketchfab.com/
   - Créer un cube colorié dans la scène 
   - Créer un cube colorié à l'aide de Vertex
+
 
 
 Level stream
