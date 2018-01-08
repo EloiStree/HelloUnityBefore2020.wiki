@@ -1,5 +1,30 @@
 # Que faisons-nous aujourd'hui
 
+
+- Quel est votre niveau comparé à la certification ?
+  - [C'est quoi ça ?](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
+  - [Unity Certification](https://docs.google.com/spreadsheets/d/1TI_-X7T4Dh67LKkINNmpfvuofxn3RCUhHVNInaRRUsw/edit#gid=0)([Objectif](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/blob/master/WebRef/Document/Unity_Certified_Developer_2017_01_01.pdf)) ?
+  - [Gameplayer Programmeur](https://docs.google.com/spreadsheets/d/1TI_-X7T4Dh67LKkINNmpfvuofxn3RCUhHVNInaRRUsw/edit#gid=1179261967)([Objectif](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/blob/master/WebRef/Document/Unity_Certified_Expert_Gameplay_Programmer_2017_09_18.pdf)) ?
+
+Savoir importé les assets des artistes
+  - ~~Animation des assets~~
+  - Ajuster la taille d'un texture
+  - Ajuster la taille d'un son
+  - Ajuster le level d'un son
+  - Ajuster un point de pivot d'un modèle 3D
+  - Savoir faire la différence entre UV & Vertex Color
+  - Savoir de quoi est composé un objet 3D
+  - Créer et manipuler les particules systèmes
+  - Importer et utiliser des shader ([Tilt Brush](https://github.com/googlevr/tilt-brush-toolkit/releases) - [Vertex Color](#))
+  - Physics Material
+
+Level stream
+- Menu -> Level 1 -> Page de chargement -> Level 2
+- Chargement progressif des niveaux ([Async](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.LoadSceneAsync.html))
+
+
+
+
 # Day 3
 ![](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/blob/master/WebRef/Image/RickAndMorty/RickPortal2_5120x2880.jpg?raw=true)
 - Vuforia: https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013
