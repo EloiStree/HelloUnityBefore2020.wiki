@@ -1,6 +1,41 @@
 # Que faisons-nous aujourd'hui
+## Objectifs
+
+# Day 2-4
+- Créer, à six, un prototype de jeu vidéo présentable sur une durée de 3 x 8 heures.
+  - La thématique est une jeu multi-joueurs local.
+- Objectifs non exhaustif
+  - Explorer la création d'un jeu dans son ensemble
+     - Menu
+     - Ingame
+     - Gameplay
+     - Game Design
+     - Grey box
+     - Gestion des niveaux
+     - Gestion de progression
+     - Recherche et intégration du son
+  - Explorer le travail en équipe de six
+    - Daily Meeting
+    - Tâches : List, Sprint, Priorité, Risque, 
+    - Délégation des tâches
+    - Rôle d'un chef d'équipe
+    - Nécessité de l'entraide
+    - Savoir signaler à l'équipe un besoin d'aide
+
+  - Game Design
+    - Définition des piliers
+    - Définition du public cible
+    - Création d'un niveau
+    - Tester un jeu régulièrement et rapidement
+    - Savoir prendre le temps d'observer un joueur
+
+  - RTFM
+    - Savoir s'adapter à une situtation inconnue
+    - Savoir chercher une information sur le manual
+    - Savoir lire un forum
 
 
+# Day 1
 - Quel est votre niveau comparé à la certification ?
   - [C'est quoi ça ?](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)
   - [Unity Certification](https://docs.google.com/spreadsheets/d/1TI_-X7T4Dh67LKkINNmpfvuofxn3RCUhHVNInaRRUsw/edit#gid=0)([Objectif](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/blob/master/WebRef/Document/Unity_Certified_Developer_2017_01_01.pdf)) ?
