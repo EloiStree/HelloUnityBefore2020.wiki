@@ -1,5 +1,13 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
+- Publier le jeu
+  - Screenshot
+  - Description
+- Créer un postmortem
+  - Noter ce qui c'est bien passé
+  - Noter ce qui c'est mal passé 
+  - Noter ce qui pourra être amélioré la prochaine fois
+
 
 # Day 2-4
 - Créer, à six, un prototype de jeu vidéo présentable sur une durée de 3 x 8 heures.
