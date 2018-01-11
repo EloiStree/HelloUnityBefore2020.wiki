@@ -10,6 +10,7 @@ _Liens temporaires au workshop actuelle_
 - [Certification](TF%23024)    
 TeamViewer: [https://go.teamviewer.com/v13/m12804249](https://go.teamviewer.com/v13/m12804249)    
 
+- [Global Game jam](GlobalGameJam2018)
 
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
