@@ -2,7 +2,6 @@
 _Liens temporaires au workshop actuelle_
 - [Objectives](Objectives)     
 => [**To Do Today**](ToDoToday) <=
-  - [5: 15-19 janvier](2018_01_19_ToDoToday)
   - [4: 8-12 janvier](2018_01_12_ToDoToday)
   - [3: 3-5 janvier](2018_01_05_ToDoToday)
   - [2: 18-21 décembre](2017_12_21_ToDoToday)
