@@ -2,11 +2,19 @@
 ## Objectifs
 - Publier le jeu
   - Screenshot
+  - Video  
   - Description
-- Créer un postmortem
+  - Lieu de stockage
+  - Credit
+- Créer un post-mortem
   - Noter ce qui c'est bien passé
   - Noter ce qui c'est mal passé 
   - Noter ce qui pourra être amélioré la prochaine fois
+  - Noter les nom des membres de votre équipe
+
+- S'exercier à sectionner votre code
+- S'exercier à push un code indépendant
+- S'exercier aux techniques d'optimisation
 
 
 # Day 2-4
