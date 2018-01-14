@@ -1,12 +1,10 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
-Challenge: [Persitance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)
-Boîte à idée: [Trello](https://trello.com/b/dyccCPso/twitch-play-games-idea)
+Challenge: [Persitance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)     
 
 
 
 ------------------------------------    
-
 # Précédemment
 
 - [x] Week #3:[3: 3-5 Janvier](2018_01_05_ToDoToday)
