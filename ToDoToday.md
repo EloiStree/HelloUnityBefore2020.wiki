@@ -1,5 +1,17 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
+![](https://cdn-images-1.medium.com/max/1600/1*i0DsUBmiJbYg_t_vgYDaqg.png)
+To Download:    
+- [Rest Client for Chrome](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
+- Implement a Twitch Chat bot
+ - https://dev.twitch.tv/
+ - https://dev.twitch.tv/dashboard/apps
+ - Redirection page: http://jams.center/twitch/oauth/
+
+- [Patreon Connection](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)([Code](https://github.com/JamsCenter/2017_07_13_Code_PatreonUnityAPI))
+
+# Day 1
+## Objectifs
 Challenge: [Persitance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)     
 - Persistence 
   - [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)
