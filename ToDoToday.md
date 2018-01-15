@@ -8,7 +8,9 @@ To Download:
  - https://dev.twitch.tv/dashboard/apps
  - Redirection page: http://jams.center/twitch/oauth/
 
+## Draft
 - [Patreon Connection](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)([Code](https://github.com/JamsCenter/2017_07_13_Code_PatreonUnityAPI))
+- [Twitter Connection](https://github.com/JamsCenter/_2017_04_22_HashTagInTheBottle/wiki/Draft:-2017-April,-21th-Saturday)
 
 # Day 1
 ## Objectifs
