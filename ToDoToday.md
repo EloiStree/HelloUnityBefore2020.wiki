@@ -2,13 +2,13 @@
 ## Objectifs
 Challenge: [Persitance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)     
 - Persistence 
-  - PlayerPrefs
-  - Fichier: csv, json, xml
-  - WWW 
-     - Download : Page, Texture, Fichier
-     - GET / POST 
-  - API, Google Sheet & Tweaking 
-    
+  - [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)
+  - Fichier: [csv](https://www.youtube.com/watch?v=96kHaIUMTEk), [json](https://www.youtube.com/results?search_query=json+unity+c%23), [xml](https://www.youtube.com/results?search_query=xml+c%23)
+  - [WWW](https://docs.unity3d.com/ScriptReference/WWW.html) 
+     - Download : Page, [Texture](https://www.youtube.com/results?search_query=www+unity), [Fichier](https://www.youtube.com/results?search_query=www+unity)
+     - [GET](https://www.youtube.com/watch?v=jbd4O39wWaM) / [POST](https://www.youtube.com/watch?v=NzGMNDgsLcY) 
+  - [Google Sheet](https://assetstore.unity.com/packages/tools/utilities/google-sheets-to-unity-73410) & Tweaking 
+  - [REST API](https://www.youtube.com/watch?v=XX5pn4pJ4b0):[POST](https://youtu.be/_6IdfPMxYFI) [Bearer](https://www.youtube.com/watch?v=XX5pn4pJ4b0) , [Auth](https://docs.unity3d.com/ScriptReference/WWWForm-headers.html)  
 
 
 ------------------------------------    
