@@ -8,10 +8,10 @@ To Download:
  - https://dev.twitch.tv/dashboard/apps
  - Redirection page: http://jams.center/twitch/oauth/
 
-## Draft
-- [Patreon Connection](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)([Code](https://github.com/JamsCenter/2017_07_13_Code_PatreonUnityAPI))
-- [Twitter Connection](https://github.com/JamsCenter/_2017_04_22_HashTagInTheBottle/wiki/Draft:-2017-April,-21th-Saturday)
-- [Facebook Connection](https://github.com/JamsCenter/2017_03_24_Wiki_UnityStreamTools/wiki/Draft:-2017-March,-27th-Monday)
+## API connection
+- [Patreon](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)([Code](https://github.com/JamsCenter/2017_07_13_Code_PatreonUnityAPI))
+- [Twitter](https://github.com/JamsCenter/_2017_04_22_HashTagInTheBottle/wiki/Draft:-2017-April,-21th-Saturday)
+- [Facebook](https://github.com/JamsCenter/2017_03_24_Wiki_UnityStreamTools/wiki/Draft:-2017-March,-27th-Monday) ([Reaction Life](https://www.youtube.com/playlist?list=PLfOULzCct2SJ6Op1OyJZF0DI15tqoCNi0))
 # Day 1
 ## Objectifs
 Challenge: [Persitance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)     
