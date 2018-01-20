@@ -56,6 +56,7 @@ TeamViewer: [https://go.teamviewer.com/v13/m46085062](https://go.teamviewer.com/
 - [Network & Communication](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23026)
 - [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
 - [Cool Tools](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23023)
+- [Speedrun Learning](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23028)
 
 ## Challenges
 - [Reigns Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
