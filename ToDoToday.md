@@ -5,7 +5,8 @@
 3. [4:45](https://www.youtube.com/watch?v=DbySIjG_wgg&t=285s): Didn't show anybody his game       
 4. [8:04](https://www.youtube.com/watch?v=DbySIjG_wgg&t=484s): Tried to please everybody with his game       
 5. [11:07](https://www.youtube.com/watch?v=DbySIjG_wgg&t=667s): Got stuck in perfectionism﻿     
-*[67 Tips for developer](http://gdu.io/insiders?ref=yt)* - *[]()*     
+*[67 Tips for developer](http://gdu.io/insiders?ref=yt)* 
+["Food for thought: Just because the software enables everyone to make apps, doesn't mean everyone should be uploading their first version creations to the app stores. People need to practice patience and refine, refine, refine before submission.﻿"](https://www.youtube.com/user/tonyfisher6379)     
   
 ## Objectifs
 - Création d'un dossier de projets
