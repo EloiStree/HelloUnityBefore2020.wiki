@@ -1,8 +1,22 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
+[![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg))](https://youtu.be/DbySIjG_wgg)
+[1:05](https://www.youtube.com/watch?v=DbySIjG_wgg&t=65s) #1 Tried to build his own game engine for his game as a beginner 
+[2:53](https://www.youtube.com/watch?v=DbySIjG_wgg&t=173s) #2 Started on a game that was too big 
+[4:45](https://www.youtube.com/watch?v=DbySIjG_wgg&t=285s) #3 Didn't show anybody his game 
+[8:04](https://www.youtube.com/watch?v=DbySIjG_wgg&t=484s) #4 Tried to please everybody with his game 
+[11:07](https://www.youtube.com/watch?v=DbySIjG_wgg&t=667s) #5 Got stuck in perfectionism﻿
 
-- Propositiond de projects réel: [ComicCon](https://comicconbrussels.com/en/languagechooser/), [Dirty Hankers](https://youtu.be/9Yy7I96nbq8?list=PLfOULzCct2SKQ-lRgO5Wp2SkZ90EyRiPo) ([Creator of PolyJamer](https://www.facebook.com/dirtyhonkers/?hc_ref=ARSjMN9_5OLJZkuyEckFjryCbu1scSzqQyo1KM8OdSwZedyp36H6a_KTafL9lz3a2RA))
+- Création d'un dossier de projets
+- Création de captures d'écran et de captures vidéo des projets
+- Création d'un portfolio sur Itch.io, ou personnalisé
+- Création de back-up et d'un dossier pour les builds
+- Nettoyage et mise en valeur du GitHub
+- Création d'une carte de visite
+  - Notion de base sur le "pitch"
+- Mise à jour de votre LinkedIn
 
+- Proposition de projets réels: [ComicCon](https://comicconbrussels.com/en/languagechooser/), [Dirty Hankers](https://youtu.be/9Yy7I96nbq8?list=PLfOULzCct2SKQ-lRgO5Wp2SkZ90EyRiPo) ([Creator of PolyJamer](https://www.facebook.com/dirtyhonkers/?hc_ref=ARSjMN9_5OLJZkuyEckFjryCbu1scSzqQyo1KM8OdSwZedyp36H6a_KTafL9lz3a2RA))
 
 -----------------------------------------------------
 ## Objectifs
