@@ -1,5 +1,12 @@
 # Que faisons-nous aujourd'hui
 ## Objectifs
+
+- Propositiond de projects réel: [ComicCon](https://comicconbrussels.com/en/languagechooser/), [Dirty Hankers](https://youtu.be/9Yy7I96nbq8?list=PLfOULzCct2SKQ-lRgO5Wp2SkZ90EyRiPo) ([Creator of PolyJamer](https://www.facebook.com/dirtyhonkers/?hc_ref=ARSjMN9_5OLJZkuyEckFjryCbu1scSzqQyo1KM8OdSwZedyp36H6a_KTafL9lz3a2RA))
+
+
+-----------------------------------------------------
+## Objectifs
+
 ![](https://cdn-images-1.medium.com/max/1600/1*i0DsUBmiJbYg_t_vgYDaqg.png)
 To Download:    
 - [Rest Client for Chrome](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
