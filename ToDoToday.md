@@ -1,11 +1,12 @@
 # Que faisons-nous aujourd'hui
-[![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg)](https://youtu.be/DbySIjG_wgg)     
+[![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg)](https://youtu.be/DbySIjG_wgg)
 1. [1:05](https://www.youtube.com/watch?v=DbySIjG_wgg&t=65s): Tried to build his own game engine for his game as a beginner       
 2. [2:53](https://www.youtube.com/watch?v=DbySIjG_wgg&t=173s): Started on a game that was too big (scope is to big)   
 3. [4:45](https://www.youtube.com/watch?v=DbySIjG_wgg&t=285s): Didn't show anybody his game       
 4. [8:04](https://www.youtube.com/watch?v=DbySIjG_wgg&t=484s): Tried to please everybody with his game       
 5. [11:07](https://www.youtube.com/watch?v=DbySIjG_wgg&t=667s): Got stuck in perfectionism﻿     
-
+*[67 Tips for developer](http://gdu.io/insiders?ref=yt)* - *[]()*     
+  
 ## Objectifs
 - Création d'un dossier de projets
 - Création de captures d'écran et de captures vidéo des projets
@@ -13,7 +14,7 @@
 - Création de back-up et d'un dossier pour les builds
 - Nettoyage et mise en valeur du GitHub
 - Création d'une carte de visite
-  - Notion de base sur le "pitch"
+  - Notion de base sur le "pitch" 
 - Mise à jour de votre LinkedIn
 
 ### Proposition de projets réels
