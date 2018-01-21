@@ -20,34 +20,6 @@
 - [ComicCon](https://comicconbrussels.com/en/languagechooser/) 
 - [Dirty Hankers](https://youtu.be/9Yy7I96nbq8?list=PLfOULzCct2SKQ-lRgO5Wp2SkZ90EyRiPo) ([Creator of PolyJamer](https://www.facebook.com/dirtyhonkers/?hc_ref=ARSjMN9_5OLJZkuyEckFjryCbu1scSzqQyo1KM8OdSwZedyp36H6a_KTafL9lz3a2RA))
 
------------------------------------------------------
-## Objectifs
-
-![](https://cdn-images-1.medium.com/max/1600/1*i0DsUBmiJbYg_t_vgYDaqg.png)
-To Download:    
-- [Rest Client for Chrome](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
-- Implement a Twitch Chat bot
- - https://dev.twitch.tv/
- - https://dev.twitch.tv/dashboard/apps
- - Redirection page: http://jams.center/twitch/oauth/
-
-## API connection
-- [Patreon](https://github.com/JamsCenter/2017_07_13_Wiki_PatreonUnityAPI/wiki)([Code](https://github.com/JamsCenter/2017_07_13_Code_PatreonUnityAPI))
-- [Twitter](https://github.com/JamsCenter/_2017_04_22_HashTagInTheBottle/wiki/Draft:-2017-April,-21th-Saturday)
-- [Facebook](https://github.com/JamsCenter/2017_03_24_Wiki_UnityStreamTools/wiki/Draft:-2017-March,-27th-Monday) ([Reaction Life](https://www.youtube.com/playlist?list=PLfOULzCct2SJ6Op1OyJZF0DI15tqoCNi0))
-# Day 1
-## Objectifs
-Challenge: [Persitance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)     
-- Persistence 
-  - [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)
-  - Fichier: [csv](https://www.youtube.com/watch?v=96kHaIUMTEk), [json](https://www.youtube.com/results?search_query=json+unity+c%23), [xml](https://www.youtube.com/results?search_query=xml+c%23)
-  - [WWW](https://docs.unity3d.com/ScriptReference/WWW.html) 
-     - Download : Page, [Texture](https://www.youtube.com/results?search_query=www+unity), [Fichier](https://www.youtube.com/results?search_query=www+unity)
-     - [GET](https://www.youtube.com/watch?v=jbd4O39wWaM) / [POST](https://www.youtube.com/watch?v=NzGMNDgsLcY) 
-  - [Google Sheet](https://assetstore.unity.com/packages/tools/utilities/google-sheets-to-unity-73410) & Tweaking 
-  - [REST API](https://www.youtube.com/watch?v=XX5pn4pJ4b0):[POST](https://youtu.be/_6IdfPMxYFI) [Bearer](https://www.youtube.com/watch?v=XX5pn4pJ4b0) , [Auth](https://docs.unity3d.com/ScriptReference/WWWForm-headers.html)  
-
-
 ------------------------------------    
 # Précédemment
 
