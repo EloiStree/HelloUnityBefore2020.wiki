@@ -1,5 +1,4 @@
 # Que faisons-nous aujourd'hui
-## Objectifs
 [![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg))](https://youtu.be/DbySIjG_wgg)      
 1. [1:05](https://www.youtube.com/watch?v=DbySIjG_wgg&t=65s): Tried to build his own game engine for his game as a beginner       
 2. [2:53](https://www.youtube.com/watch?v=DbySIjG_wgg&t=173s): Started on a game that was too big      
@@ -7,6 +6,7 @@
 4. [8:04](https://www.youtube.com/watch?v=DbySIjG_wgg&t=484s): Tried to please everybody with his game       
 5. [11:07](https://www.youtube.com/watch?v=DbySIjG_wgg&t=667s): Got stuck in perfectionism﻿     
 
+## Objectifs
 - Création d'un dossier de projets
 - Création de captures d'écran et de captures vidéo des projets
 - Création d'un portfolio sur Itch.io, ou personnalisé
