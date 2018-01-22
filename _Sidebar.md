@@ -56,8 +56,9 @@ TeamViewer: [https://go.teamviewer.com/v13/m46085062](https://go.teamviewer.com/
 - [Visual Studio: Tips & Tricks](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23021) 
 - [Network & Communication](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23026)
 - [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
-- [Cool Tools](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23023)
 - [Speedrun Learning](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23028)
+- [Persistance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23029)
+- [Cool Tools](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23023)
 
 ## Challenges
 - [Reigns Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
@@ -67,7 +68,6 @@ TeamViewer: [https://go.teamviewer.com/v13/m46085062](https://go.teamviewer.com/
 - [Twitch Play](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237010)
 - [70 FPS](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237012)
 - [Vuforia Screen Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013)
-- [Persistance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)
 - [Intern-ship & Job](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237015)
 ### After work
 - [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
