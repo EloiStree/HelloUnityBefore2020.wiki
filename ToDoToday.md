@@ -10,7 +10,7 @@
 ["Food for thought: Just because the software enables everyone to make apps, doesn't mean everyone should be uploading their first version creations to the app stores. People need to practice patience and refine, refine, refine before submission.﻿"](https://www.youtube.com/user/tonyfisher6379)     
   
 ## Objectifs
-Goal:[Job, Internship & ](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237015)      
+Goal: [Job, Internship & ](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237015)      
 Challenge: [GoldenEye](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23029)      
 - Création d'un dossier de projets
 - Création de captures d'écran et de captures vidéo des projets
