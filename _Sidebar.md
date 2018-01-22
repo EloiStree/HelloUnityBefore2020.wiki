@@ -69,7 +69,7 @@ TeamViewer: [https://go.teamviewer.com/v13/m46085062](https://go.teamviewer.com/
 - [Twitch Play](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237010)
 - [70 FPS](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237012)
 - [Vuforia Screen Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013)
-- [GoldenEyee](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23029)
+- [GoldenEye](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23029)
 
 ### After work
 - [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
