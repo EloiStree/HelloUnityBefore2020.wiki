@@ -68,6 +68,7 @@ TeamViewer: [https://go.teamviewer.com/v13/m46085062](https://go.teamviewer.com/
 - [70 FPS](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237012)
 - [Vuforia Screen Game](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237013)
 - [Persistance & API](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237014)
+- [Intern-ship & Job](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237015)
 ### After work
 - [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
 
