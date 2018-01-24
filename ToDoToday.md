@@ -1,4 +1,8 @@
 # Que faisons-nous aujourd'hui
+## Objectifs
+
+- [shoot in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting)
+
 
 ## Objectifs
 ![](https://wallpaperscraft.com/image/boy_goku_genkidama_brunette_muscles_moon_force_23018_1280x960.jpg)
