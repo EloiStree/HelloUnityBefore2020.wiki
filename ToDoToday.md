@@ -3,6 +3,7 @@
 ## Objectifs
 ![](https://wallpaperscraft.com/image/boy_goku_genkidama_brunette_muscles_moon_force_23018_1280x960.jpg)
 Cours: [Network](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23026)
+Challenge: ![](https://github.com/JamsCenter/2017_01_23_SimpleButtonGame)
 - [NetworkManager](https://docs.unity3d.com/ScriptReference/Networking.NetworkManager.html) , [NetworkManagerHUD](https://docs.unity3d.com/ScriptReference/Networking.NetworkManagerHUD.html), [NetworkIdentity](https://docs.unity3d.com/ScriptReference/Networking.NetworkIdentity.html)
 - [SyncVar](https://docs.unity3d.com/ScriptReference/Networking.SyncVarAttribute.html), [hook](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/networking-player-health)
 - [UNet Action](https://docs.unity3d.com/Manual/UNetActions.html)
