@@ -9,9 +9,11 @@ Cours: [Network](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/
   - [ClientRPC](https://docs.unity3d.com/ScriptReference/Networking.ClientRpcAttribute.html), [Command](https://docs.unity3d.com/ScriptReference/Networking.CommandAttribute.html)
   - [isServer](https://docs.unity3d.com/ScriptReference/Network-isServer.html), [isLocalPlayer](https://docs.unity3d.com/ScriptReference/Networking.NetworkBehaviour-isLocalPlayer.html)
 
-## Muti
 
 
+## Day 1
+
+### Objectifs
 [![5 Dev Mistakes](http://img.youtube.com/vi/DbySIjG_wgg/maxresdefault.jpg)](https://youtu.be/DbySIjG_wgg)
 1. [1:05](https://www.youtube.com/watch?v=DbySIjG_wgg&t=65s): Tried to build his own game engine for his game as a beginner       
 2. [2:53](https://www.youtube.com/watch?v=DbySIjG_wgg&t=173s): Started on a game that was too big (scope is to big)   
