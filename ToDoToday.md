@@ -2,7 +2,7 @@
 ## Objectifs
 
 ![](http://cdn-static.denofgeek.com/sites/denofgeek/files/3/79//25_scorched_earth.jpg)
-[NetworkTransform](https://docs.unity3d.com/Manual/class-NetworkTransform.html)- [shoot in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting)
+[NetworkTransform](https://docs.unity3d.com/Manual/class-NetworkTransform.html)- [shoot in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting) - [Network.Spawning()](https://docs.unity3d.com/ScriptReference/Networking.NetworkServer.Spawn.html)
 
 
 ## Objectifs
