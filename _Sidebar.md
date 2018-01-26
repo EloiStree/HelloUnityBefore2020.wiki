@@ -8,9 +8,7 @@ _Liens temporaires au workshop actuelle_
   - [2: 18-21 décembre](2017_12_21_ToDoToday)
   - [1: 11-15 décembre](2017_12_15_ToDoToday)
 
-- [Attendants Info ](Objectives#participants)
-- [Certification](TF%23024)    
-TeamViewer: [https://go.teamviewer.com/v13/m03872788](https://go.teamviewer.com/v13/m03872788)    
+- [Attendants Info ](Objectives#participants) 
 
 - [Global Game jam](GlobalGameJam2018)
 
