@@ -3,10 +3,10 @@
 ## Day 4
 ### Objectifs
 ![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2015/02/global_game_jam_logo.jpg)      
-- Clean projects folder
-- Creation of backup
-- Creation of portfolio content
-- preparation of the global game jam.
+- Nettoyer et réorganiser la structure des projets produits
+- Création de back-up des projects de la formation
+- Création de contenu photo et vidéo à but d'alimenter le portfolio et les archives
+- Préparation à la participation pour la global game jam 2018.
 
 ## Day 3
 ### Objectifs
