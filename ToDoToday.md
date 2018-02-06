@@ -1,11 +1,20 @@
 # Que faisons-nous aujourd'hui
-## Objectifs
 
+## Day 4
+### Objectifs
+![](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2015/02/global_game_jam_logo.jpg)      
+- Clean projects folder
+- Creation of backup
+- Creation of portfolio content
+- preparation of the global game jam.
+
+## Day 3
+### Objectifs
 ![](http://cdn-static.denofgeek.com/sites/denofgeek/files/3/79//25_scorched_earth.jpg)
 [NetworkTransform](https://docs.unity3d.com/Manual/class-NetworkTransform.html)- [shoot in UNet](https://unity3d.com/fr/learn/tutorials/topics/multiplayer-networking/adding-multiplayer-shooting) - [Network.Spawning()](https://docs.unity3d.com/ScriptReference/Networking.NetworkServer.Spawn.html)
 
-
-## Objectifs
+## Day 2
+### Objectifs
 ![](https://wallpaperscraft.com/image/boy_goku_genkidama_brunette_muscles_moon_force_23018_1280x960.jpg)
 Cours: [Network](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23026)     
 Challenge: Goku Challenge        
