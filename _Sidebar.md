@@ -1,16 +1,18 @@
 # Technifutur
-_Liens temporaires au workshop actuelle_
 - [Objectives](Objectives)     
+- [Attendants Info](Objectives#participants) 
+
+## Artiste
+_Liens temporaires au workshop actuelle_
 => [**To Do Today**](ToDoToday) <=
+
+## Programmeur
+  - [6: 22-26 janvier](2018_01_26_ToDoToDay)
   - [5: 14-19 janvier](2018_01_19_ToDoToDay)
   - [4: 8-12 janvier](2018_01_12_ToDoToday)
   - [3: 3-5 janvier](2018_01_05_ToDoToday)
   - [2: 18-21 décembre](2017_12_21_ToDoToday)
   - [1: 11-15 décembre](2017_12_15_ToDoToday)
-
-- [Attendants Info ](Objectives#participants) 
-
-- [Global Game jam](GlobalGameJam2018)
 
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
