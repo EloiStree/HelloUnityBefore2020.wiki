@@ -100,17 +100,6 @@ A | B | C
 [BADOU 	Shaun](https://www.linkedin.com/in/shaun-badou/) | [HUTTMACHER	Olivier](https://www.linkedin.com/in/olivier-huttmacher-6259b2a8/) | [JANSSENS	François](https://www.linkedin.com/in/fran%C3%A7ois-janssens/)     
 [GRANDRY	Rémy](https://www.linkedin.com/in/remygrandry/) | [JAMART	Jérôme](https://www.linkedin.com/in/jeromejamart/) | [LOUITON	Valery](https://www.linkedin.com/in/valery-louiton-455a24153/)
 
-### Git
-- [Corentin Gengler](https://github.com/CorentinGengler)
-- [Didztm](https://github.com/didztm)
-- [Exentro](https://github.com/Exentro)
-- [Fancois19](https://github.com/Francois19)
-- [GameDevLiege](https://github.com/gamedevliege)
-- [Jerome](https://github.com/JeromeJ)
-- [Kenbiesse](https://github.com/Kenbiesse)
-- [Olygood](https://github.com/olygood)
-- [SlimRyGy](https://github.com/SlimRyGy)
-- [Sta-ces](https://github.com/Sta-ces)
 
 
 ## Mentors
