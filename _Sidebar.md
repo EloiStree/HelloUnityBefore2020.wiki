@@ -1,11 +1,12 @@
 # Technifutur
-- [Objectives](Objectives)     
+- [Objectives Developer](Objectives)
+- [Objectives artistes](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)     
 - [Attendants Info](Objectives#participants) 
 
 ## Artiste
-_Liens temporaires au workshop actuelle_
-=> [**To Do Today**](ToDoToday) <=
-
+_Liens temporaires au workshop actuelle_     
+=> [**To Do Today**](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/ToDoToday) <=    
+- [1: 12 février](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_12_ToDoToday)    
 ## Programmeur
   - [6: 22-26 janvier](2018_01_26_ToDoToDay)
   - [5: 14-19 janvier](2018_01_19_ToDoToDay)
