@@ -24,7 +24,7 @@
 
 
 #### Organisateurs
-[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/)       
+[![](https://www.technobel.be/img/logo_technobel_web.png)](https://www.technobel.be/)       
 -         
 [![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)      
 
