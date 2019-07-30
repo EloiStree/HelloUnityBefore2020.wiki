@@ -6,7 +6,7 @@
 
 ## Programmeur
 - [Objectives Developer](Objectives)
-  - [7: 12-16 février](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_16_ToDoToDay)
+  - [7: 12-16 février (Art)](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_16_ToDoToDay)
   - [6: 22-26 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_26_ToDoToDay)
   - [5: 14-19 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_19_ToDoToDay)
   - [4: 8-12 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_12_ToDoToday)
